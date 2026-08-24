@@ -28,7 +28,7 @@ jobs:
       - run: npm test
       # The data layer is generated, so prove it still matches the workbook
       # it claims to come from rather than trusting the committed copy.
-      - run: python tools/build_cbax.py data/cbax-model-oct25.xlsx
+      - run: python3 tools/build_cbax.py data/cbax-model-oct25.xlsx
       - name: Fail if the committed CBAx data is stale
         run: git diff --exit-code src/data/cbax.json
 
