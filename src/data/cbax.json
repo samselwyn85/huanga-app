@@ -1,0 +1,4820 @@
+{
+ "vintage": {
+  "model": "cbax-model-oct25.xlsx",
+  "label": "CBAx Spreadsheet Model — October 2025 (Budget 2026)",
+  "priceYear": 2026,
+  "publisher": "The Treasury, New Zealand",
+  "licence": "CC BY 4.0",
+  "url": "https://www.treasury.govt.nz/publications/guide/cbax-spreadsheet-model",
+  "sha256": "d36ce847010082b78a8fbe8b8b6547058380c5f678351d59c16af416abd4695d",
+  "sheet": "Database"
+ },
+ "discountRates": {
+  "nonCommercial": {
+   "primary": 0.02,
+   "sensitivity": 0.08,
+   "term": [
+    {
+     "toYear": 30,
+     "rate": 0.02
+    },
+    {
+     "toYear": 100,
+     "rate": 0.015
+    },
+    {
+     "toYear": null,
+     "rate": 0.01
+    }
+   ]
+  },
+  "commercial": {
+   "primary": 0.08,
+   "sensitivity": 0.02,
+   "term": [
+    {
+     "toYear": null,
+     "rate": 0.08
+    }
+   ]
+  }
+ },
+ "guidance": {
+  "lengthOfImpactYears": [
+   2,
+   5
+  ],
+  "robustReturnRange": [
+   1,
+   2
+  ],
+  "maxHorizonYears": 50,
+  "citation": "CBAx Tool User Guidance, November 2025"
+ },
+ "count": 269,
+ "skippedBlankRows": 34,
+ "duplicateRowNumbers": [],
+ "entries": [
+  {
+   "row": 3,
+   "description": "Superannuation - Generalised",
+   "value": -24850.96,
+   "direction": "cost",
+   "valueAtSource": -23690.471999999998,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Average across different options has been used"
+  },
+  {
+   "row": 4,
+   "description": "Superannuation or veterans pension - Single, living alone",
+   "value": -29369.33,
+   "direction": "cost",
+   "valueAtSource": -27997.839999999997,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Net weekly rate, as at 1 April 2025, at M tax code, annualised"
+  },
+  {
+   "row": 5,
+   "description": "Superannuation or veterans pension - Single, sharing",
+   "value": -27109.98,
+   "direction": "cost",
+   "valueAtSource": -25844.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Net weekly rate, as at 1 April 2025, at M tax code, annualised"
+  },
+  {
+   "row": 6,
+   "description": "Superannuation or veterans pension - Married, civil union, or de facto couple, both qualify (each)",
+   "value": -22591.84,
+   "direction": "cost",
+   "valueAtSource": -21536.84,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Net weekly rate, as at 1 April 2025, at M tax code, annualised"
+  },
+  {
+   "row": 7,
+   "description": "Superannuation or veterans pension - Married, civil union, or de facto couple, with non-qualified spouse included (each)",
+   "value": -22591.84,
+   "direction": "cost",
+   "valueAtSource": -21536.84,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Net weekly rate, as at 1 April 2025, at M tax code, annualised"
+  },
+  {
+   "row": 8,
+   "description": "Superannuation or veterans pension - Married couple, with non-qualified spouse included before 1 October 1991 (each)",
+   "value": -22591.84,
+   "direction": "cost",
+   "valueAtSource": -21536.84,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Net weekly rate, as at 1 April 2025, at M tax code, annualised"
+  },
+  {
+   "row": 9,
+   "description": "Orphan's Benefit or Unsupported Child's Benefit - Generalised",
+   "value": -16967.2,
+   "direction": "cost",
+   "valueAtSource": -16174.86,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Average across different options has been used"
+  },
+  {
+   "row": 10,
+   "description": "Orphan's Benefit or Unsupported Child's Benefit - Under 5",
+   "value": -15951.8,
+   "direction": "cost",
+   "valueAtSource": -15206.88,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025. Non-taxable."
+  },
+  {
+   "row": 11,
+   "description": "Orphan's Benefit or Unsupported Child's Benefit - 5 to 9",
+   "value": -16062.53,
+   "direction": "cost",
+   "valueAtSource": -15312.440000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025. Non-taxable."
+  },
+  {
+   "row": 12,
+   "description": "Orphan's Benefit or Unsupported Child's Benefit - 10 to 13",
+   "value": -17307.84,
+   "direction": "cost",
+   "valueAtSource": -16499.600000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025. Non-taxable."
+  },
+  {
+   "row": 13,
+   "description": "Orphan's Benefit or Unsupported Child's Benefit - 14+",
+   "value": -18546.61,
+   "direction": "cost",
+   "valueAtSource": -17680.52,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025. Non-taxable."
+  },
+  {
+   "row": 14,
+   "description": "Foster care allowance - Generalised",
+   "value": -17086.82,
+   "direction": "cost",
+   "valueAtSource": -16288.896000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Average across different options has been used"
+  },
+  {
+   "row": 15,
+   "description": "Foster care allowance - under 5",
+   "value": -15951.8,
+   "direction": "cost",
+   "valueAtSource": -15206.88,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 16,
+   "description": "Foster care allowance - 5 to 9",
+   "value": -16062.53,
+   "direction": "cost",
+   "valueAtSource": -15312.440000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 17,
+   "description": "Foster care allowance - 10 to 13",
+   "value": -17307.84,
+   "direction": "cost",
+   "valueAtSource": -16499.600000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 18,
+   "description": "Foster care allowance - 14+",
+   "value": -18546.61,
+   "direction": "cost",
+   "valueAtSource": -17680.52,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 19,
+   "description": "Foster care allowance - Family home",
+   "value": -17565.31,
+   "direction": "cost",
+   "valueAtSource": -16745.04,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 20,
+   "description": "Family tax credit - Generalised",
+   "value": -7141.87,
+   "direction": "cost",
+   "valueAtSource": -6808.360000000001,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Average across different options has been used"
+  },
+  {
+   "row": 21,
+   "description": "Family tax credit - First or only child",
+   "value": -7871.17,
+   "direction": "cost",
+   "valueAtSource": -7503.6,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 22,
+   "description": "Family tax credit - Second or subsequent child",
+   "value": -6412.58,
+   "direction": "cost",
+   "valueAtSource": -6113.12,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 23,
+   "description": "Training incentive allowance",
+   "value": -5822.71,
+   "direction": "cost",
+   "valueAtSource": -5550.8,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Yearly maximum, as at 1 April 2025. Non-taxable."
+  },
+  {
+   "row": 24,
+   "description": "Jobseeker Support - Generalised without children",
+   "value": -17167.25,
+   "direction": "cost",
+   "valueAtSource": -16365.570000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Average of rates without children"
+  },
+  {
+   "row": 25,
+   "description": "Jobseeker Support - Generalised - married, civil union or de facto couple (each)",
+   "value": -17237.75,
+   "direction": "cost",
+   "valueAtSource": -16432.78,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Average of rates for couples"
+  },
+  {
+   "row": 26,
+   "description": "Jobseeker Support - Single, 18 to 19 years, at home, without children",
+   "value": -14625.75,
+   "direction": "cost",
+   "valueAtSource": -13942.76,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 27,
+   "description": "Jobseeker Support - Single, 18 to 19 years, away from home, without children",
+   "value": -17167.11,
+   "direction": "cost",
+   "valueAtSource": -16365.440000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 28,
+   "description": "Jobseeker Support - Single, 20 to 24 years, without children",
+   "value": -17167.11,
+   "direction": "cost",
+   "valueAtSource": -16365.440000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 29,
+   "description": "Jobseeker Support - Single, 25+ years, without children",
+   "value": -19709.01,
+   "direction": "cost",
+   "valueAtSource": -18788.64,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 30,
+   "description": "Jobseeker Support - Married, civil union or de facto couple, without children (each)",
+   "value": -16768.92,
+   "direction": "cost",
+   "valueAtSource": -15985.84,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 31,
+   "description": "Jobseeker Support - Married, civil union or de facto couple, with children (each)",
+   "value": -17706.58,
+   "direction": "cost",
+   "valueAtSource": -16879.72,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 32,
+   "description": "Jobseeker Support - Sole parent",
+   "value": -27590.0,
+   "direction": "cost",
+   "valueAtSource": -26301.600000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 33,
+   "description": "Young Parent Payment - Sole parent, 16 to 17 years, living with or supported by parents (parents who earn less than the Family Tax Credit threshold)",
+   "value": -15916.34,
+   "direction": "cost",
+   "valueAtSource": -15173.080000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, assuming parents earn less than the Family Tax Credit threshold, as at 1 April 2025"
+  },
+  {
+   "row": 34,
+   "description": "Youth payment - Single 16-17 years (each)",
+   "value": -17167.11,
+   "direction": "cost",
+   "valueAtSource": -16365.440000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 35,
+   "description": "Youth payment - Married, civil union, or de facto couple (each)",
+   "value": -16768.92,
+   "direction": "cost",
+   "valueAtSource": -15985.84,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 36,
+   "description": "Grandparented Woman alone or Domestic Purposes Benefit woman alone",
+   "value": -20342.31,
+   "direction": "cost",
+   "valueAtSource": -19392.36,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 37,
+   "description": "Accommodation supplement - Generalised (across areas)",
+   "value": -7841.17,
+   "direction": "cost",
+   "valueAtSource": -7475.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income",
+    "Studylink, 2022"
+   ],
+   "explanation": "Average across different options has been used"
+  },
+  {
+   "row": 38,
+   "description": "Accommodation supplement - Married, civil union or de facto couple (without children) - Maximum - Area 1 (Northern & Central Auckland)",
+   "value": -12818.6,
+   "direction": "cost",
+   "valueAtSource": -12220.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income",
+    "Studylink, 2022"
+   ],
+   "explanation": "Weekly rates annualised (Married, civil union, or defacto couple total without children, or 2 person family), as at 1 April 2024"
+  },
+  {
+   "row": 39,
+   "description": "Accommodation supplement - Married, civil union or de facto couple (without children) - Maximum - Area 2 (North and South Island incl. Wellington and Christchurch)",
+   "value": -8454.82,
+   "direction": "cost",
+   "valueAtSource": -8060.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income",
+    "Studylink, 2022"
+   ],
+   "explanation": "Weekly rates annualised (Married, civil union, or defacto couple total without children, or 2 person family), as at 1 April 2024"
+  },
+  {
+   "row": 40,
+   "description": "Accommodation supplement - Married, civil union or de facto couple (without children) - Maximum - Area 3 (North and South Island)",
+   "value": -5727.46,
+   "direction": "cost",
+   "valueAtSource": -5460.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income",
+    "Studylink, 2022"
+   ],
+   "explanation": "Weekly rates annualised (Married, civil union, or defacto couple total without children, or 2 person family), as at 1 April 2024"
+  },
+  {
+   "row": 41,
+   "description": "Accommodation supplement - Married, civil union or de facto couple (without children) - Maximum - Area 4 (Outside areas 1-3)",
+   "value": -4363.78,
+   "direction": "cost",
+   "valueAtSource": -4160.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income",
+    "Studylink, 2022"
+   ],
+   "explanation": "Weekly rates annualised (Married, civil union, or defacto couple total without children, or 2 person family), as at 1 April 2024"
+  },
+  {
+   "row": 42,
+   "description": "Supported living payment - Generalised",
+   "value": -22236.41,
+   "direction": "cost",
+   "valueAtSource": -21198.007999999998,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Average across different options has been used"
+  },
+  {
+   "row": 43,
+   "description": "Supported living payment - Single/16-17",
+   "value": -18826.44,
+   "direction": "cost",
+   "valueAtSource": -17947.28,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 44,
+   "description": "Supported living payment - Single/18+",
+   "value": -22462.56,
+   "direction": "cost",
+   "valueAtSource": -21413.600000000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 45,
+   "description": "Supported living payment - Married, civil union, or de facto couple (each)",
+   "value": -19083.36,
+   "direction": "cost",
+   "valueAtSource": -18192.2,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 46,
+   "description": "Supported living payment - Sole parent",
+   "value": -30787.56,
+   "direction": "cost",
+   "valueAtSource": -29349.839999999997,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 47,
+   "description": "Supported living payment - Married, civil union, or de facto couple with children (each)",
+   "value": -20022.11,
+   "direction": "cost",
+   "valueAtSource": -19087.12,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 48,
+   "description": "Standard disability allowance (maximum)",
+   "value": -4382.87,
+   "direction": "cost",
+   "valueAtSource": -4178.2,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 49,
+   "description": "Special disability allowance",
+   "value": -2733.36,
+   "direction": "cost",
+   "valueAtSource": -2605.72,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 50,
+   "description": "Child disability allowance",
+   "value": -3302.84,
+   "direction": "cost",
+   "valueAtSource": -3148.6,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Social Development",
+   "yearOfData": "2025",
+   "sources": [
+    "Benefit rates at 1 April 2025 - Work and Income"
+   ],
+   "explanation": "Weekly rates annualised, as at 1 April 2025"
+  },
+  {
+   "row": 51,
+   "description": "25% of Minimum wage annualised after tax (33% of annual wages, eg 4 months)",
+   "value": 3705.59,
+   "direction": "benefit",
+   "valueAtSource": 3532.55058,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of 33% of full time tax exclusive annualised minimum wage, based on a 40 hour working week. Tax estimated based on rates applying from 31 July 2024, 33% applied to gross income level."
+  },
+  {
+   "row": 52,
+   "description": "25% of Minimum wage annualised after tax (66% of annual wages, eg 8 months)",
+   "value": 7124.82,
+   "direction": "benefit",
+   "valueAtSource": 6792.10116,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of 33% of full time tax exclusive annualised minimum wage, based on a 40 hour working week. Tax estimated based on rates applying from 31 July 2024, 33% applied to gross income level."
+  },
+  {
+   "row": 53,
+   "description": "25% of Minimum wage annualised after tax (100% of annual wages)",
+   "value": 10647.65,
+   "direction": "benefit",
+   "valueAtSource": 10150.426,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of 33% of full time tax exclusive annualised minimum wage, based on a 40 hour working week. Tax estimated based on rates applying from 31 July 2024, 33% applied to gross income level."
+  },
+  {
+   "row": 54,
+   "description": "25% of Income tax and ACC levy: Minimum wage annualised (33% of annual wages, eg 4 months)",
+   "value": 524.54,
+   "direction": "benefit",
+   "valueAtSource": 500.04942000000005,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Tax estimated based on rates applying from 31 July 2024, 33% applied to gross income level."
+  },
+  {
+   "row": 55,
+   "description": "25% of Income tax and ACC levy: Minimum wage annualised (66% of annual wages, eg 8 months)",
+   "value": 1335.46,
+   "direction": "benefit",
+   "valueAtSource": 1273.09884,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Tax estimated based on rates applying from 31 July 2024, 66% applied to gross income level."
+  },
+  {
+   "row": 56,
+   "description": "25% of Income tax and ACC levy: Minimum wage annualised (100% of annual wages)",
+   "value": 2170.95,
+   "direction": "benefit",
+   "valueAtSource": 2069.574,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 57,
+   "description": "25% of Income tax and ACC levy: Average annual income - No qualification",
+   "value": 4768.19,
+   "direction": "benefit",
+   "valueAtSource": 4545.522,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 58,
+   "description": "25% of Income tax and ACC levy: Average annual income - Lower secondary school qualification",
+   "value": 4498.7,
+   "direction": "benefit",
+   "valueAtSource": 4288.6173,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 59,
+   "description": "25% of Income tax and ACC levy: Average annual income - Upper secondary school qualification",
+   "value": 4891.11,
+   "direction": "benefit",
+   "valueAtSource": 4662.7066,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 60,
+   "description": "25% of Income tax and ACC levy: Average annual income - Level 1-3 post-school certificate",
+   "value": 4161.62,
+   "direction": "benefit",
+   "valueAtSource": 3967.2805999999996,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 61,
+   "description": "25% of Income tax and ACC levy: Average annual income - Level 4-6 certificate or diploma",
+   "value": 5160.6,
+   "direction": "benefit",
+   "valueAtSource": 4919.6113,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 62,
+   "description": "25% of Income tax and ACC levy: Average annual income - Bachelor's degree / level 7",
+   "value": 6356.76,
+   "direction": "benefit",
+   "valueAtSource": 6059.9076,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2025"
+  },
+  {
+   "row": 63,
+   "description": "25% of Income tax and ACC levy: Average annual income - Postgraduate or higher degree",
+   "value": 7335.43,
+   "direction": "benefit",
+   "valueAtSource": 6992.8773,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 64,
+   "description": "25% of Income tax and ACC levy: Average annual income - Other post-school",
+   "value": 5061.32,
+   "direction": "benefit",
+   "valueAtSource": 4824.9622,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 65,
+   "description": "25% of Income tax and ACC levy: Average annual income - Total",
+   "value": 5869.78,
+   "direction": "benefit",
+   "valueAtSource": 5595.6763,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 66,
+   "description": "25% of Income tax and ACC levy: Marginal value - No qualification to Upper secondary school qualification",
+   "value": 122.92,
+   "direction": "benefit",
+   "valueAtSource": 117.1846000000005,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of  upper secondary school qualification compared with no qualification"
+  },
+  {
+   "row": 67,
+   "description": "25% of Income tax and ACC levy: Marginal value - No qualification to  Level 1-3 post-school certificate",
+   "value": -606.57,
+   "direction": "cost",
+   "valueAtSource": -578.2414000000003,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of Level 1-3 post-school certificate compared with no qualification"
+  },
+  {
+   "row": 68,
+   "description": "25% of Income tax and ACC levy: Marginal value - Upper secondary school qualification to Level 4-6 certificate/diploma",
+   "value": 269.49,
+   "direction": "benefit",
+   "valueAtSource": 256.90469999999914,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of Upper secondary school qualification to Level 4-6 certificate/diploma"
+  },
+  {
+   "row": 69,
+   "description": "25% of Income tax and ACC levy: Marginal value - Upper secondary school qualification to Other post school",
+   "value": 170.2,
+   "direction": "benefit",
+   "valueAtSource": 162.2555999999995,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of other school compared with upper secondary qualification"
+  },
+  {
+   "row": 70,
+   "description": "25% of Income tax and ACC levy: Marginal value - Upper secondary school qualification to Bachelor’s degree",
+   "value": 1465.64,
+   "direction": "benefit",
+   "valueAtSource": 1397.200999999999,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of Bachelor's level compared to upper secondary level"
+  },
+  {
+   "row": 71,
+   "description": "25% of Income tax and ACC levy: Marginal value - Bachelor’s degree to Postgraduate",
+   "value": 978.67,
+   "direction": "benefit",
+   "valueAtSource": 932.9697000000006,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of postgraduate level compared to Bachelor's level"
+  },
+  {
+   "row": 72,
+   "description": "100% of Minimum wage annualised after tax (33% of annual wages, eg 4 months)",
+   "value": 14822.38,
+   "direction": "benefit",
+   "valueAtSource": 14130.20232,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "33% of full time tax exclusive annualised minimum wage, based on a 40 hour working week. Tax estimated based on rates applying from 31 July 2024, 33% applied to gross income level."
+  },
+  {
+   "row": 73,
+   "description": "100% of Minimum wage annualised after tax (66% of annual wages, eg 8 months)",
+   "value": 28499.27,
+   "direction": "benefit",
+   "valueAtSource": 27168.40464,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "66% of full time tax exclusive annualised minimum wage, based on a 40 hour working week.Tax estimated based on rates applying from 31 July 2024, 66% applied to gross income level."
+  },
+  {
+   "row": 74,
+   "description": "100% of Minimum wage annualised after tax (100% of annual wages)",
+   "value": 42590.6,
+   "direction": "benefit",
+   "valueAtSource": 40601.704,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "100% of full time tax exclusive annualised minimum wage, based on a 40 hour working week. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 75,
+   "description": "100% of Income tax and ACC levy: Minimum wage annualised (33% of annual wages, eg 4 months)",
+   "value": 2098.18,
+   "direction": "benefit",
+   "valueAtSource": 2000.1976800000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income less government transfers, based on 52 week year. Tax estimated based on rates applying from 31 July 2024, 33% applied to gross income level."
+  },
+  {
+   "row": 76,
+   "description": "100% of Income tax and ACC levy: Minimum wage annualised (66% of annual wages, eg 8 months)",
+   "value": 5341.85,
+   "direction": "benefit",
+   "valueAtSource": 5092.39536,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income less government transfers, based on 52 week year. Tax estimated based on rates applying from 31 July 2024, 66% applied to gross income level."
+  },
+  {
+   "row": 77,
+   "description": "100% of Income tax and ACC levy: Minimum wage annualised (100% of annual wages)",
+   "value": 8683.81,
+   "direction": "benefit",
+   "valueAtSource": 8278.296,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "MBIE, 2025",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income less government transfers, based on 52 week year. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 78,
+   "description": "100% of Income tax and ACC levy: Average annual income - No qualification",
+   "value": 19072.75,
+   "direction": "benefit",
+   "valueAtSource": 18182.088,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 79,
+   "description": "100% of Income tax and ACC levy: Average annual income - Lower secondary school qualification",
+   "value": 17994.79,
+   "direction": "benefit",
+   "valueAtSource": 17154.4692,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 80,
+   "description": "100% of Income tax and ACC levy: Average annual income - Upper secondary school qualification",
+   "value": 19564.45,
+   "direction": "benefit",
+   "valueAtSource": 18650.8264,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 81,
+   "description": "100% of Income tax and ACC levy: Average annual income - Level 1-3 post-school certificate",
+   "value": 16646.48,
+   "direction": "benefit",
+   "valueAtSource": 15869.122399999998,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ.Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 82,
+   "description": "100% of Income tax and ACC levy: Average annual income - Level 4-6 certificate or diploma",
+   "value": 20642.41,
+   "direction": "benefit",
+   "valueAtSource": 19678.4452,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 83,
+   "description": "100% of Income tax and ACC levy: Average annual income - Bachelor's degree / level 7",
+   "value": 25427.02,
+   "direction": "benefit",
+   "valueAtSource": 24239.6304,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 84,
+   "description": "100% of Income tax and ACC levy: Average annual income - Postgraduate or higher degree",
+   "value": 29341.71,
+   "direction": "benefit",
+   "valueAtSource": 27971.5092,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 85,
+   "description": "100% of Income tax and ACC levy: Average annual income - Other post-school",
+   "value": 20245.26,
+   "direction": "benefit",
+   "valueAtSource": 19299.8488,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 86,
+   "description": "100% of Income tax and ACC levy: Average annual income - Total",
+   "value": 23479.14,
+   "direction": "benefit",
+   "valueAtSource": 22382.7052,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 87,
+   "description": "100% of Income tax and ACC levy: Marginal value - No qualification to Upper secondary school qualification",
+   "value": 491.7,
+   "direction": "benefit",
+   "valueAtSource": 468.738400000002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of upper secondary school qualification compared with no qualification"
+  },
+  {
+   "row": 88,
+   "description": "100% of Income tax and ACC levy: Marginal value - No qualification to  Level 1-3 post-school certificate",
+   "value": -2426.27,
+   "direction": "cost",
+   "valueAtSource": -2312.9656000000014,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of Level 1-3 post-school certificate compared with no qualification"
+  },
+  {
+   "row": 89,
+   "description": "100% of Income tax and ACC levy: Marginal value - Upper secondary school qualification to Level 4-6 certificate/diploma",
+   "value": 1077.96,
+   "direction": "benefit",
+   "valueAtSource": 1027.6187999999966,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of Level 4-6 post-school certificate compared with no qualification"
+  },
+  {
+   "row": 90,
+   "description": "100% of Income tax and ACC levy: Marginal value - Upper secondary school qualification to Other post school",
+   "value": 680.82,
+   "direction": "benefit",
+   "valueAtSource": 649.022399999998,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of other school compared with upper secondary qualification"
+  },
+  {
+   "row": 91,
+   "description": "100% of Income tax and ACC levy: Marginal value - Upper secondary school qualification to Bachelor’s degree",
+   "value": 5862.58,
+   "direction": "benefit",
+   "valueAtSource": 5588.803999999996,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of Bachelor's level compared to upper secondary level"
+  },
+  {
+   "row": 92,
+   "description": "100% of Income tax and ACC levy: Marginal value - Bachelor’s degree to Postgraduate",
+   "value": 3914.69,
+   "direction": "benefit",
+   "valueAtSource": 3731.8788000000022,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "government",
+   "sector": "Revenue",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of postgraduate level compared to Bachelor's level"
+  },
+  {
+   "row": 93,
+   "description": "25% of Average annual income - No qualification",
+   "value": 16641.61,
+   "direction": "benefit",
+   "valueAtSource": 15864.478,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 94,
+   "description": "25% of Average annual income - Lower secondary school qualification",
+   "value": 16133.8,
+   "direction": "benefit",
+   "valueAtSource": 15380.3827,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 95,
+   "description": "25% of Average annual income - Upper secondary school qualification",
+   "value": 16873.24,
+   "direction": "benefit",
+   "valueAtSource": 16085.293399999999,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 96,
+   "description": "25% of Average annual income - Level 1-3 post-school certificate",
+   "value": 15420.84,
+   "direction": "benefit",
+   "valueAtSource": 14700.7194,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 97,
+   "description": "25% of Average annual income - Level 4-6 certificate or diploma",
+   "value": 17381.05,
+   "direction": "benefit",
+   "valueAtSource": 16569.3887,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 98,
+   "description": "25% of Average annual income - Bachelor's degree / level 7",
+   "value": 19635.01,
+   "direction": "benefit",
+   "valueAtSource": 18718.0924,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2025"
+  },
+  {
+   "row": 99,
+   "description": "25% of Average annual income - Postgraduate or higher degree",
+   "value": 21479.16,
+   "direction": "benefit",
+   "valueAtSource": 20476.1227,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 100,
+   "description": "25% of Average annual income - Other post-school",
+   "value": 17193.96,
+   "direction": "benefit",
+   "valueAtSource": 16391.0378,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 101,
+   "description": "25% of Average annual income - Total",
+   "value": 18717.39,
+   "direction": "benefit",
+   "valueAtSource": 17843.3237,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. A quarter of Tax component of annualised income less government transfers, based on 52 week year. Stats NZ has updated its classifcation of  qualifications. The qualifications are no longer classified by NCEA level. The values here reflect the data by the classification produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 102,
+   "description": "25% of Marginal value - No qualification to Upper secondary school qualification",
+   "value": 231.63,
+   "direction": "benefit",
+   "valueAtSource": 220.8153999999995,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of  upper secondary school qualification compared with no qualification"
+  },
+  {
+   "row": 103,
+   "description": "25% of Marginal value - No qualification to  Level 1-3 post-school certificate",
+   "value": -1220.77,
+   "direction": "cost",
+   "valueAtSource": -1163.7585999999992,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of Level 1-3 post-school certificate compared with no qualification"
+  },
+  {
+   "row": 104,
+   "description": "25% of Marginal value - Upper secondary school qualification to Level 4-6 certificate/diploma",
+   "value": 507.81,
+   "direction": "benefit",
+   "valueAtSource": 484.09530000000086,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of Upper secondary school qualification to Level 4-6 certificate/diploma"
+  },
+  {
+   "row": 105,
+   "description": "25% of Marginal value - Upper secondary school qualification to Other post school",
+   "value": 320.72,
+   "direction": "benefit",
+   "valueAtSource": 305.7443999999996,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of other school compared with upper secondary qualification"
+  },
+  {
+   "row": 106,
+   "description": "25% of Marginal value - Upper secondary school qualification to Bachelor’s degree",
+   "value": 2761.77,
+   "direction": "benefit",
+   "valueAtSource": 2632.7990000000027,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of Bachelor's level compared to upper secondary level"
+  },
+  {
+   "row": 107,
+   "description": "25% of Marginal value - Bachelor’s degree to Postgraduate",
+   "value": 1844.15,
+   "direction": "benefit",
+   "valueAtSource": 1758.0302999999985,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "25% to recognise the displacement effect and the opportunity cost of labour. Marginal value from increased income tax and ACC levies of postgraduate level compared to Bachelor's level"
+  },
+  {
+   "row": 108,
+   "description": "1 hour citizen compliance burden - Cost of an individual's time",
+   "value": -34.84,
+   "direction": "cost",
+   "valueAtSource": -33.21327353846154,
+   "unit": "Per hour",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Labour market statistics: June 2025 quarter | Stats NZ",
+    "Inland Revenue, 2021",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Average ordinary time hourly earnings multiplied by 40 hours multiplied by 52 weeks, net of tax and ACC, per hour.  To capture the cost of compliance with government processes e.g. filling in forms"
+  },
+  {
+   "row": 109,
+   "description": "15 minutes citizen compliance burden - Cost of an individual's time",
+   "value": -8.71,
+   "direction": "cost",
+   "valueAtSource": -8.303318384615386,
+   "unit": "Per event",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Labour market statistics: June 2025 quarter | Stats NZ",
+    "Inland Revenue, 2021",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Average ordinary time hourly earnings multiplied by 40 hours multiplied by 52 weeks, net of tax and ACC, per hour.  To capture the cost of compliance with government processes e.g. filling in forms"
+  },
+  {
+   "row": 110,
+   "description": "100% of Average annual income - No qualification",
+   "value": 66566.44,
+   "direction": "benefit",
+   "valueAtSource": 63457.912,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 111,
+   "description": "100% of Average annual income - Lower secondary school qualification",
+   "value": 64535.2,
+   "direction": "benefit",
+   "valueAtSource": 61521.5308,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 112,
+   "description": "100% of Average annual income - Upper secondary school qualification",
+   "value": 67492.97,
+   "direction": "benefit",
+   "valueAtSource": 64341.173599999995,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 113,
+   "description": "100% of Average annual income - Level 1-3 post-school certificate",
+   "value": 61683.37,
+   "direction": "benefit",
+   "valueAtSource": 58802.8776,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ.Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 114,
+   "description": "100% of Average annual income - Level 4-6 certificate or diploma",
+   "value": 69524.2,
+   "direction": "benefit",
+   "valueAtSource": 66277.5548,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 115,
+   "description": "100% of Average annual income - Bachelor's degree / level 7",
+   "value": 78540.04,
+   "direction": "benefit",
+   "valueAtSource": 74872.3696,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 116,
+   "description": "100% of Average annual income - Postgraduate or higher degree",
+   "value": 85916.63,
+   "direction": "benefit",
+   "valueAtSource": 81904.4908,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 117,
+   "description": "100% of Average annual income - Other post-school",
+   "value": 68775.85,
+   "direction": "benefit",
+   "valueAtSource": 65564.1512,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 118,
+   "description": "100% of Average annual income - Total",
+   "value": 74869.56,
+   "direction": "benefit",
+   "valueAtSource": 71373.2948,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Tax component of annualised income based on 52 week year.  The values here reflect the data by the classification of qualifications produced by Stats NZ. Tax estimated based on rates applying from 31 July 2024"
+  },
+  {
+   "row": 119,
+   "description": "100% of Marginal value - No qualification to Upper secondary school qualification",
+   "value": 926.53,
+   "direction": "benefit",
+   "valueAtSource": 883.261599999998,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of upper secondary school qualification compared with no qualification"
+  },
+  {
+   "row": 120,
+   "description": "100% of Marginal value - No qualification to  Level 1-3 post-school certificate",
+   "value": -4883.06,
+   "direction": "cost",
+   "valueAtSource": -4655.034399999997,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of Level 1-3 post-school certificate compared with no qualification"
+  },
+  {
+   "row": 121,
+   "description": "100% of Marginal value - Upper secondary school qualification to Level 4-6 certificate/diploma",
+   "value": 2031.24,
+   "direction": "benefit",
+   "valueAtSource": 1936.3812000000034,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of Level 4-6 post-school certificate compared with no qualification"
+  },
+  {
+   "row": 122,
+   "description": "100% of Marginal value - Upper secondary school qualification to Other post school",
+   "value": 1282.89,
+   "direction": "benefit",
+   "valueAtSource": 1222.9775999999983,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of other school compared with upper secondary qualification"
+  },
+  {
+   "row": 123,
+   "description": "100% of Marginal value - Upper secondary school qualification to Bachelor’s degree",
+   "value": 11047.07,
+   "direction": "benefit",
+   "valueAtSource": 10531.19600000001,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of Bachelor's level compared to upper secondary level"
+  },
+  {
+   "row": 124,
+   "description": "100% of Marginal value - Bachelor’s degree to Postgraduate",
+   "value": 7376.59,
+   "direction": "benefit",
+   "valueAtSource": 7032.121199999994,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Earnings from main wage and salary job by industry (ANZSIC 2006), sex, and highest qualification",
+    "Inland Revenue, 2025",
+    "ACC earners' levy, IRD 2022"
+   ],
+   "explanation": "Marginal value from increased income tax and ACC levies of postgraduate level compared to Bachelor's level"
+  },
+  {
+   "row": 125,
+   "description": "International tourist spend per day (all visitor types)",
+   "value": 294.76,
+   "direction": "benefit",
+   "valueAtSource": 281.0,
+   "unit": "Per day",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "International Visitor Survey - Q2 2025 results.pdf"
+   ],
+   "explanation": "Taking the \"Median daily spend per visitor by country - Q1 2024\" value for 'All countries'"
+  },
+  {
+   "row": 126,
+   "description": "Cost to health system from fatal crash",
+   "value": -19099.73,
+   "direction": "cost",
+   "valueAtSource": -17600.0,
+   "unit": "Per incident",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2024",
+   "sources": [
+    "Social Cost of Road Crashes and Injuries - Te Manatu Waka (2025)"
+   ],
+   "explanation": "Note that this value includes the health impact to Government only. See tab 'Cost per reported inj & crash'."
+  },
+  {
+   "row": 127,
+   "description": "Cost to health system of serious crash",
+   "value": -23549.1,
+   "direction": "cost",
+   "valueAtSource": -21700.0,
+   "unit": "Per incident",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2024",
+   "sources": [
+    "Social Cost of Road Crashes and Injuries - Te Manatu Waka (2025)"
+   ],
+   "explanation": "Note that this value includes the health impact to Government only. See tab 'Cost per reported inj & crash'."
+  },
+  {
+   "row": 128,
+   "description": "Physical health gain from walking",
+   "value": 13.16,
+   "direction": "benefit",
+   "valueAtSource": 9.9,
+   "unit": "Per pedestrian km",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual (2024)"
+   ],
+   "explanation": "Health benefits for new user ($/km) - Table 6, page 54. The maximum annual benefit per new user is $3,100 (2021)."
+  },
+  {
+   "row": 129,
+   "description": "Physical health gain from cycling (conventional)",
+   "value": 6.51,
+   "direction": "benefit",
+   "valueAtSource": 4.9,
+   "unit": "Per pedestrian km",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual (2024)"
+   ],
+   "explanation": "Health benefits for new user ($/km) - Table 7, page 55. The maximum annual benefit per new user is $6,200 (2021)."
+  },
+  {
+   "row": 130,
+   "description": "Physical health gain from cycling (electric-assisted)",
+   "value": 3.32,
+   "direction": "benefit",
+   "valueAtSource": 2.5,
+   "unit": "Per pedestrian km",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual (2024)"
+   ],
+   "explanation": "Health benefits for new user ($/km) - Table 7, page 55. The maximum annual benefit per new user is $4,600 (2021)."
+  },
+  {
+   "row": 131,
+   "description": "Property value decrease per additional dB noise (per property)",
+   "value": -9658.01,
+   "direction": "cost",
+   "valueAtSource": -9207.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual",
+    "REINZ - New Zealand Property Report - July 2025"
+   ],
+   "explanation": "Includes only impact on residential property prices, not health or wellbeing impacts. Based on April 2024 average national property price."
+  },
+  {
+   "row": 132,
+   "description": "Property value decrease per additional dB noise (per resident)",
+   "value": -3449.29,
+   "direction": "cost",
+   "valueAtSource": -3288.214285714286,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual",
+    "REINZ - New Zealand Property Report - July 2025"
+   ],
+   "explanation": "Includes only impact on residential property prices, not health or wellbeing impacts. Based on April 2024 average national property price, per household resident."
+  },
+  {
+   "row": 133,
+   "description": "Social cost of fatal road crashes",
+   "value": -18536938.56,
+   "direction": "cost",
+   "valueAtSource": -17081400.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2024",
+   "sources": [
+    "Social Cost of Road Crashes and Injuries - Te Manatu Waka (2025)",
+    "OECD (2025) Mortality Risk Valuation in Policy Assessment"
+   ],
+   "explanation": "Represents the social cost per crash. This includes loss of life and life quality, loss of output due to temporary incapacitation, medical costs, legal and court costs, and vehicle damage costs. See 'Cost per injuries & crashes' tab."
+  },
+  {
+   "row": 134,
+   "description": "Social cost of serious road crashes",
+   "value": -1017603.2,
+   "direction": "cost",
+   "valueAtSource": -937700.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2024",
+   "sources": [
+    "Social Cost of Road Crashes and Injuries - Te Manatu Waka (2025)"
+   ],
+   "explanation": "Represents the social cost per crash. This includes loss of life and life quality, loss of output due to temporary incapacitation, medical costs, legal and court costs, and vehicle damage costs. See 'Cost per injuries & crashes' tab."
+  },
+  {
+   "row": 135,
+   "description": "Social cost of minor road crashes",
+   "value": -120241.48,
+   "direction": "cost",
+   "valueAtSource": -110800.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2024",
+   "sources": [
+    "Social Cost of Road Crashes and Injuries - Te Manatu Waka (2025)"
+   ],
+   "explanation": "Represents the social cost per crash. This includes loss of life and life quality, loss of output due to temporary incapacitation, medical costs, legal and court costs, and vehicle damage costs. See 'Cost per injuries & crashes' tab."
+  },
+  {
+   "row": 136,
+   "description": "Average maximum annual private contribution for rest home costs (aged residential care)",
+   "value": -81509.27,
+   "direction": "cost",
+   "valueAtSource": -77702.94402411109,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Maximum Contribution Applying in Each Region From 1 July 2025 | Ministry of Health NZ"
+   ],
+   "explanation": "Average of regional weekly amounts annualised. This is the maximum an individual is liable to pay for aged residential care"
+  },
+  {
+   "row": 137,
+   "description": "Dementia care",
+   "value": -262.53,
+   "direction": "cost",
+   "valueAtSource": -170.0,
+   "unit": "Per day",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "See Community health services costs, Table 6"
+  },
+  {
+   "row": 138,
+   "description": "Hospice care",
+   "value": -1065.58,
+   "direction": "cost",
+   "valueAtSource": -690.0,
+   "unit": "Per day",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "See Community health services costs, Table 6"
+  },
+  {
+   "row": 139,
+   "description": "Inpatient hospital visit",
+   "value": -8150.59,
+   "direction": "cost",
+   "valueAtSource": -6530.2,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2022",
+   "sources": [
+    "Pharmac 2023 Cost Spreadsheet for CUAs"
+   ],
+   "explanation": "This is the 2022/23 cost-weight unit price for inpatient hospital visits. This is highly variable. Page 66."
+  },
+  {
+   "row": 140,
+   "description": "Outpatient hospital visit",
+   "value": -540.51,
+   "direction": "cost",
+   "valueAtSource": -350.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "See Hospital costs, outpatient costs in Table 5."
+  },
+  {
+   "row": 141,
+   "description": "Intensive care unit",
+   "value": -8493.73,
+   "direction": "cost",
+   "valueAtSource": -5500.0,
+   "unit": "Per day",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Hospital Costs, Inpatient costs, Table 4."
+  },
+  {
+   "row": 142,
+   "description": "Emergency room",
+   "value": -571.4,
+   "direction": "cost",
+   "valueAtSource": -370.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "See Hospital costs, outpatient costs, other costs in Table 5."
+  },
+  {
+   "row": 143,
+   "description": "Specialist visit (initial)",
+   "value": -540.51,
+   "direction": "cost",
+   "valueAtSource": -350.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Table 5: Physician visit (initial) Taking the approximate of average of initial consultation (as advised by Pharmac), Costs grouped by all specialties. Costs may differ by specialty."
+  },
+  {
+   "row": 144,
+   "description": "Specialist (subsequent)",
+   "value": -386.08,
+   "direction": "cost",
+   "valueAtSource": -250.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Table 5: Physician Visit (subsequent) Taking the approximate of average of subsequent consultation (as advised by Pharmac) Costs grouped by all specialties. Costs may differ by specialty."
+  },
+  {
+   "row": 145,
+   "description": "Specialist (per hour)",
+   "value": -231.65,
+   "direction": "cost",
+   "valueAtSource": -150.0,
+   "unit": "Per hour",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Table 4: Additional Hospital inpatient costs: Human resources, Specialist hourly rate. Estimate based on salary and number of working hours per year, and includes overheads (overheads estimated to be 50% of salary cost)."
+  },
+  {
+   "row": 146,
+   "description": "Practice nurse visit",
+   "value": -61.77,
+   "direction": "cost",
+   "valueAtSource": -40.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Primary health care, Table 3: nurse costs, practice nurse visit"
+  },
+  {
+   "row": 147,
+   "description": "Home nurse visit",
+   "value": -154.43,
+   "direction": "cost",
+   "valueAtSource": -100.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Page 8, The cost of home visits by a district nurse for administration should be included in the \nanalysis in cases where more frequent visits are required for the administration of \ntreatment. An approximate cost of $100 can be included in the analysis."
+  },
+  {
+   "row": 148,
+   "description": "Hospital nurse",
+   "value": -84.94,
+   "direction": "cost",
+   "valueAtSource": -55.0,
+   "unit": "Per hour",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Table 4: Additional Hospital inpatient costs: Human resources, Hospital Nurse. Estimate based on salary and number of working hours per year, and includes overheads (overheads estimated to be 50% of salary cost)."
+  },
+  {
+   "row": 149,
+   "description": "Community services nurse",
+   "value": -68.65,
+   "direction": "cost",
+   "valueAtSource": -55.0,
+   "unit": "Per hour",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2022",
+   "sources": [
+    "Pharmac 2023 Cost Spreadsheet for CUAs"
+   ],
+   "explanation": "\"Healthcare workers\" tab, value for 'Nurse (registered), including public health nurses, community nurses, Registered Midwives'"
+  },
+  {
+   "row": 150,
+   "description": "GP visit (20 minutes) - Privately funded",
+   "value": -123.55,
+   "direction": "cost",
+   "valueAtSource": -80.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Primary health care, Table 3: General Practitioner costs, GP practice visit. Estimated average cost. Includes both patient co-payment and government contribution. GST-exclusive."
+  },
+  {
+   "row": 151,
+   "description": "GP visit (20 minutes) - Publicly funded (patient co-payment)",
+   "value": -43.68,
+   "direction": "cost",
+   "valueAtSource": -35.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2022",
+   "sources": [
+    "Pharmac 2023 Cost Spreadsheet for CUAs"
+   ],
+   "explanation": "\"Primary Care\" tab, value for 'GP visit patient co-payment'"
+  },
+  {
+   "row": 152,
+   "description": "GP visit (20 minutes) - Publicly funded (Government contribution)",
+   "value": -56.17,
+   "direction": "cost",
+   "valueAtSource": -45.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2022",
+   "sources": [
+    "Pharmac 2023 Cost Spreadsheet for CUAs"
+   ],
+   "explanation": "\"Primary Care\" tab, value for 'GP visit cost to government'"
+  },
+  {
+   "row": 153,
+   "description": "Hospital pharmacist",
+   "value": -84.94,
+   "direction": "cost",
+   "valueAtSource": -55.0,
+   "unit": "Per hour",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2018",
+   "sources": [
+    "Cost Resource Manual - Pharmac | Te Pātaka Whaioranga | NZ Government"
+   ],
+   "explanation": "Table 2, Human Resource costs, Hospital pharmacist."
+  },
+  {
+   "row": 154,
+   "description": "Relief of dental pain service - Privately funded",
+   "value": -41.96,
+   "direction": "cost",
+   "valueAtSource": -40.0,
+   "unit": "Per visit",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Canterbury DHB relief of dental pain service"
+   ],
+   "explanation": "Subsidised charges apply for the Relief of Pain Clinic service. Total cost for a consult and treatment on the same day $40."
+  },
+  {
+   "row": 155,
+   "description": "Dental Benefit - Publicly funded",
+   "value": -1085.21,
+   "direction": "cost",
+   "valueAtSource": -1000.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2024",
+   "sources": [
+    "Work and Income - Te Kiranga Tangata"
+   ],
+   "explanation": "People can apply for up to $1,000 a year (any 52-week period), to help with immediate and essential dental treatment."
+  },
+  {
+   "row": 156,
+   "description": "Quality-adjusted life year (QALY) gained (central) based on Pharmac",
+   "value": 36669.79,
+   "direction": "benefit",
+   "valueAtSource": 32258.064516129034,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2023",
+   "sources": [
+    "Pharmac Annual Reports",
+    "McGabe et al., 2008"
+   ],
+   "explanation": "Measure not available in 2023/24 report. In Pharmac Annual reports funded proposals with QALYs per $m spent;in 2022/23 n=31.  Alternative value can be used in specific contexts with supporting evidence."
+  },
+  {
+   "row": 157,
+   "description": "Value of a Statistical Life (VoSL) - midpoint",
+   "value": 16615947.33,
+   "direction": "benefit",
+   "valueAtSource": 12500000.0,
+   "unit": "Per life",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Social Cost of Road Crashes and Injuries - Te Manatu Waka (2022)",
+    "OECD (2025) Mortality Risk Valuation in Policy Assessment"
+   ],
+   "explanation": "Includes only loss of life, not other costs arising from a crash (eg reduced economic productivity, medical costs).  Alternative values may be more appropriate for non-transport circumstances."
+  },
+  {
+   "row": 158,
+   "description": "Value of a Statistical Life (VoSL) - minimum",
+   "value": 10767133.87,
+   "direction": "benefit",
+   "valueAtSource": 8100000.0,
+   "unit": "Per life",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits & Costs Survey 2023",
+    "Waka Kotahi - Monetised Benefits & Costs Manual 2023",
+    "OECD (2025) Mortality Risk Valuation in Policy Assessment"
+   ],
+   "explanation": "Includes only loss of life, not other costs arising from a crash (eg reduced economic productivity, medical costs).  Alternative values may be more appropriate for non-transport circumstances."
+  },
+  {
+   "row": 159,
+   "description": "Annual aged residential care costs (rest home care)  - average publicly funded portion",
+   "value": -30703.98,
+   "direction": "cost",
+   "valueAtSource": -27010.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 160,
+   "description": "Annual aged residential care costs (rest home care)  - average privately funded portion",
+   "value": -45226.14,
+   "direction": "cost",
+   "valueAtSource": -39785.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 161,
+   "description": "Annual aged residential care costs (dementia care)  - average publicly funded portion",
+   "value": -55184.19,
+   "direction": "cost",
+   "valueAtSource": -48545.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 162,
+   "description": "Annual aged residential care costs (dementia care)  - average privately funded portion",
+   "value": -47715.65,
+   "direction": "cost",
+   "valueAtSource": -41975.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 163,
+   "description": "Annual aged residential care costs (hospital care)  - average publicly funded portion",
+   "value": -78419.63,
+   "direction": "cost",
+   "valueAtSource": -68985.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 164,
+   "description": "Annual aged residential care costs (hospital care)  - average privately funded portion",
+   "value": -45226.14,
+   "direction": "cost",
+   "valueAtSource": -39785.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 165,
+   "description": "Annual aged residential care costs (psychogeriatric care)  - average publicly funded portion",
+   "value": -95431.3,
+   "direction": "cost",
+   "valueAtSource": -83950.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 166,
+   "description": "Annual aged residential care costs (psychogeriatric care)  - average privately funded portion",
+   "value": -42321.71,
+   "direction": "cost",
+   "valueAtSource": -37230.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2023",
+   "sources": [
+    "Te Whatu Ora, 2024"
+   ],
+   "explanation": "Average across NZ. Prices vary by location. Means testing (income and asset tests) also affects the amount paid by DHBs."
+  },
+  {
+   "row": 167,
+   "description": "House condition: Minor problems (General population)",
+   "value": -3194.39,
+   "direction": "cost",
+   "valueAtSource": -2173.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 168,
+   "description": "Housing condition: some problems (General population)",
+   "value": -5944.83,
+   "direction": "cost",
+   "valueAtSource": -4044.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 169,
+   "description": "Housing condition: Very bad / extreme problems (general population)",
+   "value": -9758.1,
+   "direction": "cost",
+   "valueAtSource": -6638.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 170,
+   "description": "House mould: some (general population)",
+   "value": -3181.16,
+   "direction": "cost",
+   "valueAtSource": -2164.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 171,
+   "description": "House mould: very bad (general population)",
+   "value": -4929.03,
+   "direction": "cost",
+   "valueAtSource": -3353.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 172,
+   "description": "House cold: sometimes (general population)",
+   "value": -5278.9,
+   "direction": "cost",
+   "valueAtSource": -3591.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 173,
+   "description": "House cold: sometimes (Kainga Ora tenant)",
+   "value": -11203.15,
+   "direction": "cost",
+   "valueAtSource": -7621.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 174,
+   "description": "House cold: often/always (general population)",
+   "value": -7980.83,
+   "direction": "cost",
+   "valueAtSource": -5429.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 175,
+   "description": "House cold: often/always (Kainga Ora tenant)",
+   "value": -11702.96,
+   "direction": "cost",
+   "valueAtSource": -7961.0,
+   "unit": "Per year",
+   "domain": "Housing",
+   "domainAtSource": "Housing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 176,
+   "description": "Unemployment (general population)",
+   "value": -9544.95,
+   "direction": "cost",
+   "valueAtSource": -6493.0,
+   "unit": "Per year",
+   "domain": "Work, care and volunteering",
+   "domainAtSource": "Work, care and volunteering",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 177,
+   "description": "Unemployment (Kainga ora tenant)",
+   "value": -7110.57,
+   "direction": "cost",
+   "valueAtSource": -4837.0,
+   "unit": "Per year",
+   "domain": "Work, care and volunteering",
+   "domainAtSource": "Work, care and volunteering",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 178,
+   "description": "Victim of discrimination (general population)",
+   "value": -8110.19,
+   "direction": "cost",
+   "valueAtSource": -5517.0,
+   "unit": "Per year",
+   "domain": "Engagement and voice",
+   "domainAtSource": "Engagement and voice",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 179,
+   "description": "Victim of discrimination (Kainga ora tenant)",
+   "value": -9938.92,
+   "direction": "cost",
+   "valueAtSource": -6761.0,
+   "unit": "Per year",
+   "domain": "Engagement and voice",
+   "domainAtSource": "Engagement and voice",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 180,
+   "description": "Victim of a crime (general population)",
+   "value": -4208.71,
+   "direction": "cost",
+   "valueAtSource": -2863.0,
+   "unit": "Per year",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 181,
+   "description": "Victim of a crime (Kainga ora tenant)",
+   "value": -9525.84,
+   "direction": "cost",
+   "valueAtSource": -6480.0,
+   "unit": "Per year",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 182,
+   "description": "Member of volunteering group (general population)",
+   "value": 3145.88,
+   "direction": "benefit",
+   "valueAtSource": 2140.0,
+   "unit": "Per year",
+   "domain": "Engagement and voice",
+   "domainAtSource": "Engagement and voice",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 183,
+   "description": "Physical health (0-100 scale) (general population)",
+   "value": 357.22,
+   "direction": "benefit",
+   "valueAtSource": 243.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 184,
+   "description": "Mental health (0-100 scale) (general population)",
+   "value": 1692.01,
+   "direction": "benefit",
+   "valueAtSource": 1151.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 185,
+   "description": "Mental health (0-100 scale) (Kainga ora tenant)",
+   "value": 1636.15,
+   "direction": "benefit",
+   "valueAtSource": 1113.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 186,
+   "description": "Drugs or alcohol problem in neighbourhood",
+   "value": -2150.66,
+   "direction": "cost",
+   "valueAtSource": -1463.0,
+   "unit": "Per year",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 187,
+   "description": "Cultural expression (0-5 scale) (general population)",
+   "value": 4354.25,
+   "direction": "benefit",
+   "valueAtSource": 2962.0,
+   "unit": "Per year",
+   "domain": "Cultural capability and belonging",
+   "domainAtSource": "Cultural capability and belonging",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 188,
+   "description": "Cultural expression (0-5 scale) (Kainga ora tenant)",
+   "value": 5993.34,
+   "direction": "benefit",
+   "valueAtSource": 4077.0,
+   "unit": "Per year",
+   "domain": "Cultural capability and belonging",
+   "domainAtSource": "Cultural capability and belonging",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 189,
+   "description": "Lonely (0-5 scale) (general population)",
+   "value": -3454.59,
+   "direction": "cost",
+   "valueAtSource": -2350.0,
+   "unit": "Per year",
+   "domain": "Family and friends",
+   "domainAtSource": "Family and friends",
+   "party": "non-government",
+   "sector": "Private impact",
+   "yearOfData": "2019",
+   "sources": [
+    "Smith & Davies (2020) for Kāinga Ora",
+    "General Social Survey (GSS) - Stats NZ DataInfo+"
+   ],
+   "explanation": "Kāinga Ora published updated research and values in September 2021. Subjective wellbeing valuation technique. Value is for the relevant population (General population) and is on an annual basis."
+  },
+  {
+   "row": 190,
+   "description": "Waste sent to landfill: Municipal landfill (class 1)",
+   "value": -151.05,
+   "direction": "cost",
+   "valueAtSource": -144.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Waste Disposal Levy Expansion | Minsitry for the Environment",
+    "Reducing waste: a more effective landfill levy consultation document | Ministry for the Environment"
+   ],
+   "explanation": "Cost is based on indicative average charge of $79 (from consultation analysis, Table 17, p.75), plus waste levy. Class 1 is waste that could discharge contaminants/emissions sent to landfill."
+  },
+  {
+   "row": 191,
+   "description": "Waste sent to landfill: Construction and demolition fill (class 2)",
+   "value": -70.81,
+   "direction": "cost",
+   "valueAtSource": -67.5,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Waste Disposal Levy Expansion | Minsitry for the Environment",
+    "Reducing waste: a more effective landfill levy consultation document | Ministry for the Environment"
+   ],
+   "explanation": "Cost is based on indicative average charge of $32.50 (from consultation analysis, Table 17, p.75), plus waste levy. Class 2 is solid wastes from construction and demolition with lower potential for environmental harm sent to landfill."
+  },
+  {
+   "row": 192,
+   "description": "Waste sent to landfill: Managed fill (class 3)",
+   "value": -49.83,
+   "direction": "cost",
+   "valueAtSource": -47.5,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Waste Disposal Levy Expansion | Minsitry for the Environment",
+    "Reducing waste: a more effective landfill levy consultation document | Ministry for the Environment"
+   ],
+   "explanation": "Cost is based on indicative average charge of $32.50 (from consultation analysis, Table 17, p.75), plus waste levy. Class 3 is contaminated but non-hazardous soils and other inert materials sent to landfill."
+  },
+  {
+   "row": 193,
+   "description": "Waste sent to landfill: Controlled fill (class 4)",
+   "value": -49.83,
+   "direction": "cost",
+   "valueAtSource": -47.5,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "Waste Disposal Levy Expansion | Minsitry for the Environment",
+    "Reducing waste: a more effective landfill levy consultation document | Ministry for the Environment"
+   ],
+   "explanation": "Cost is based on indicative average charge of $32.50 (from consultation analysis, Table 17, p.75), plus waste levy. Class 4 is soils and other inert materials with low levels of contamination relative to receiving environment sent to landfill."
+  },
+  {
+   "row": 194,
+   "description": "Cost of replacing wetland ecosystem services with physical infrastructure - per hectare",
+   "value": -71502.58,
+   "direction": "cost",
+   "valueAtSource": -48640.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Infrastructure",
+   "yearOfData": "2019",
+   "sources": [
+    "Essential freshwater reforms (Interim RIS, Part II, Appendix 13), MfE 2019"
+   ],
+   "explanation": "Estimated cost for replacing valuable ecosystem services of lost non-protected inland wetlands with infrastructure like flood barriers and dams. See Part II, Appendix 13, p.262 (2019)."
+  },
+  {
+   "row": 195,
+   "description": "Urban development: productivity benefits of higher density labour markets - per added employee",
+   "value": 10290.26,
+   "direction": "benefit",
+   "valueAtSource": 7000.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2019",
+   "sources": [
+    "The costs and benefits of urban development, MRCagney 2019"
+   ],
+   "explanation": "Average agglomeration benefit in production for most New Zealand cities. See p.67."
+  },
+  {
+   "row": 196,
+   "description": "Urban development: productivity benefits of higher density labour markets - per added household",
+   "value": 14700.37,
+   "direction": "benefit",
+   "valueAtSource": 10000.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2019",
+   "sources": [
+    "The costs and benefits of urban development, MRCagney 2019"
+   ],
+   "explanation": "Average agglomeration benefit in production for most New Zealand cities, assuming 1.5 employees per household.  See p.67."
+  },
+  {
+   "row": 197,
+   "description": "Urban development: cost of increased traffic congestion (Auckland) - per capita",
+   "value": -1470.04,
+   "direction": "cost",
+   "valueAtSource": -1000.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2019",
+   "sources": [
+    "The costs and benefits of urban development, MRCagney 2019"
+   ],
+   "explanation": "Average deadweight cost of increased congestion in Auckland. See p.68."
+  },
+  {
+   "row": 198,
+   "description": "Urban development: cost of increased traffic congestion (Auckland) - per household",
+   "value": -4410.11,
+   "direction": "cost",
+   "valueAtSource": -3000.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2019",
+   "sources": [
+    "The costs and benefits of urban development, MRCagney 2019"
+   ],
+   "explanation": "Average deadweight cost of increased congestion in Auckland, assuming 3 persons per household. See p.68"
+  },
+  {
+   "row": 199,
+   "description": "Urban development: mitigation cost of reduced freshwater and coastal water quality - per dwelling",
+   "value": -2205.05,
+   "direction": "cost",
+   "valueAtSource": -1500.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2019",
+   "sources": [
+    "The costs and benefits of urban development, MRCagney 2019"
+   ],
+   "explanation": "Mid-point of estimated mitigation cost of $1,000 to $2,000 per dwelling per year, based on upper range of estimated mitigation costs of $4,000 to $20,000 per dwelling (derived from Moores et al, 2016)"
+  },
+  {
+   "row": 200,
+   "description": "Urban development: loss of access to open space - per dwelling",
+   "value": -1470.04,
+   "direction": "cost",
+   "valueAtSource": -1000.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2019",
+   "sources": [
+    "The costs and benefits of urban development, MRCagney 2019"
+   ],
+   "explanation": "Mid-point of estimated $1 to $2,000 per dwelling per year, based on upper range of willingness to pay for open space of $2000 to $15,000 per hectare and assumed approximately 13 dwellings per hectare"
+  },
+  {
+   "row": 201,
+   "description": "Shadow Emissions Value CO2 - lower price path (Present – 2030)",
+   "value": -86.02,
+   "direction": "cost",
+   "valueAtSource": -82.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 202,
+   "description": "Shadow Emissions Value CO2 - central price path (Present – 2030)",
+   "value": -125.88,
+   "direction": "cost",
+   "valueAtSource": -120.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 203,
+   "description": "Shadow Emissions Value CO2 - higher price path (Present – 2030)",
+   "value": -166.79,
+   "direction": "cost",
+   "valueAtSource": -159.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 204,
+   "description": "Shadow Emissions Value CO2 - lower price path (2030 – 2050)",
+   "value": -59.79,
+   "direction": "cost",
+   "valueAtSource": -57.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 205,
+   "description": "Shadow Emissions Value CO2 - central price path (2030 – 2050)",
+   "value": -162.59,
+   "direction": "cost",
+   "valueAtSource": -155.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 206,
+   "description": "Shadow Emissions Value CO2 - higher price path (2030 – 2050)",
+   "value": -264.34,
+   "direction": "cost",
+   "valueAtSource": -252.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 207,
+   "description": "Shadow Emissions Value CO2 - lower price path (2050 – onwards)",
+   "value": -50.35,
+   "direction": "cost",
+   "valueAtSource": -48.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 208,
+   "description": "Shadow Emissions Value CO2 - central price path (2050 – onwards)",
+   "value": -248.61,
+   "direction": "cost",
+   "valueAtSource": -237.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 209,
+   "description": "Shadow Emissions Value CO2 - higher price path (2050 – onwards)",
+   "value": -477.29,
+   "direction": "cost",
+   "valueAtSource": -455.0,
+   "unit": "Per tonne",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental amenity",
+   "party": "government",
+   "sector": "Environment",
+   "yearOfData": "2025",
+   "sources": [
+    "Assessing climate change and environmental impacts in the CBAx tool"
+   ],
+   "explanation": "Shadow emissions values are based on estimates of future costs of emissions reductions (abatement) required to reach New Zealand’s domestic emissions targets. Please refer to the CBAx guidance for more information."
+  },
+  {
+   "row": 210,
+   "description": "Health loss from air emissions (PM2.5)",
+   "value": -705414.76,
+   "direction": "cost",
+   "valueAtSource": -530676.0,
+   "unit": "Per tonne",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual"
+   ],
+   "explanation": "Emissions damage costs ($/tonne - 2021). Values have been determined using the 2021 VOSL (midpoint) of $12,500,000, as per Waka Kotahi guidance. See p.57."
+  },
+  {
+   "row": 211,
+   "description": "Health loss from air emissions (NOx)",
+   "value": -432429.36,
+   "direction": "cost",
+   "valueAtSource": -325312.0,
+   "unit": "Per tonne",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual"
+   ],
+   "explanation": "Emissions damage costs ($/tonne - 2021). Values have been determined using the 2021 VOSL (midpoint) of $12,500,000, as per Waka Kotahi guidance. See p.57."
+  },
+  {
+   "row": 212,
+   "description": "Health loss from air emissions (CO)",
+   "value": -3.97,
+   "direction": "cost",
+   "valueAtSource": -2.99,
+   "unit": "Per tonne",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual"
+   ],
+   "explanation": "Emissions damage costs ($/tonne - 2021). Values have been determined using the 2021 VOSL (midpoint) of $12,500,000, as per Waka Kotahi guidance. See p.57."
+  },
+  {
+   "row": 213,
+   "description": "Health loss from air emissions (Volatile organic compounds [Hydrocarbons])",
+   "value": -1261.48,
+   "direction": "cost",
+   "valueAtSource": -949.0,
+   "unit": "Per tonne",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2021",
+   "sources": [
+    "Waka Kotahi - Monetised Benefits and Costs Manual"
+   ],
+   "explanation": "Emissions damage costs ($/tonne - 2021). Values have been determined using the 2021 VOSL (midpoint) of $12,500,000, as per Waka Kotahi guidance. See p.57."
+  },
+  {
+   "row": 214,
+   "description": "Reducing human health risk 1:20 (visitors sick each year) willingness to pay for a % point increase in water quality (per person)",
+   "value": 1.86,
+   "direction": "benefit",
+   "valueAtSource": 1.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Health",
+   "yearOfData": "2015",
+   "sources": [
+    "Non-market valuation of improvements in freshwater quality for New Zealand residents, from changes in stock exclusion policy (mpi.govt.nz)"
+   ],
+   "explanation": "$NZ 2015 Median. (0.22, 1.28) (5th percential, 95th percentile). Residents are willingness to pay $x per percentage increase in measure. See Table 4, p.35."
+  },
+  {
+   "row": 215,
+   "description": "Reducing human health risk 1:100 (visitors sick each year) willingness to pay for a % point increase in water quality (per person)",
+   "value": 1.86,
+   "direction": "benefit",
+   "valueAtSource": 1.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Health",
+   "yearOfData": "2015",
+   "sources": [
+    "Non-market valuation of improvements in freshwater quality for New Zealand residents, from changes in stock exclusion policy (mpi.govt.nz)"
+   ],
+   "explanation": "$NZ 2015 Median (0.65, 1.65) (5th percential, 95th percentile). Residents are willingness to pay $x per percentage increase in measure. See Table 4, p.35."
+  },
+  {
+   "row": 216,
+   "description": "Reducing human health risk 1:1000 (visitors sick each year) willingness to pay for a % point increase in water quality (per person)",
+   "value": 5.58,
+   "direction": "benefit",
+   "valueAtSource": 3.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "non-government",
+   "sector": "Health",
+   "yearOfData": "2015",
+   "sources": [
+    "Non-market valuation of improvements in freshwater quality for New Zealand residents, from changes in stock exclusion policy (mpi.govt.nz)"
+   ],
+   "explanation": "$NZ 2015 Median (2.79, 3.83) (5th percential, 95th percentile). Residents are willingness to pay $x per percentage increase in measure. See Table 4, p.35."
+  },
+  {
+   "row": 217,
+   "description": "Moderate ecological quality (MCI score between 80 and 99) willingness to pay for a % point increase in water quality (per person)",
+   "value": 3.72,
+   "direction": "benefit",
+   "valueAtSource": 2.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2015",
+   "sources": [
+    "Non-market valuation of improvements in freshwater quality for New Zealand residents, from changes in stock exclusion policy (mpi.govt.nz)"
+   ],
+   "explanation": "$NZ 2015 Median (1.73, 2.54) (5th percential, 95th percentile). Residents are willingness to pay $x per percentage increase in measure. See Table 4, p.35."
+  },
+  {
+   "row": 218,
+   "description": "Good ecological quality (MCI score >100)willingness to pay for a % point increase in water quality (per person)",
+   "value": 11.15,
+   "direction": "benefit",
+   "valueAtSource": 6.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2015",
+   "sources": [
+    "Non-market valuation of improvements in freshwater quality for New Zealand residents, from changes in stock exclusion policy (mpi.govt.nz)"
+   ],
+   "explanation": "$NZ 2015 Median (5.41, 5.93) (5th percential, 95th percentile). Residents are willingness to pay $x per percentage increase in measure. See Table 4, p.35."
+  },
+  {
+   "row": 219,
+   "description": "Moderate water clarity (visibility between 1.2m and 2.4m) willingness to pay for a % point increase in water quality (per person)",
+   "value": 7.44,
+   "direction": "benefit",
+   "valueAtSource": 4.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2015",
+   "sources": [
+    "Non-market valuation of improvements in freshwater quality for New Zealand residents, from changes in stock exclusion policy (mpi.govt.nz)"
+   ],
+   "explanation": "$NZ 2015 Median (3.64, 4.62) (5th percential, 95th percentile). Residents are willingness to pay $x per percentage increase in measure. See Table 4, p.35."
+  },
+  {
+   "row": 220,
+   "description": "Good water clarity (visibility of ≥2.5m) willingness to pay for a % point increase in water quality (per person)",
+   "value": 13.01,
+   "direction": "benefit",
+   "valueAtSource": 7.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2015",
+   "sources": [
+    "Non-market valuation of improvements in freshwater quality for New Zealand residents, from changes in stock exclusion policy (mpi.govt.nz)"
+   ],
+   "explanation": "$NZ 2015 Median (6.93, 7.86) (5th percential, 95th percentile). Residents are willingness to pay $x per percentage increase in measure. See Table 4, p.35."
+  },
+  {
+   "row": 221,
+   "description": "Prevent extinction of up to 3 susceptible native species (willingness to pay per person)",
+   "value": 34.8,
+   "direction": "benefit",
+   "valueAtSource": 21.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 14,35)"
+  },
+  {
+   "row": 222,
+   "description": "Prevent extinction of up to 6 susceptible native species (willingness to pay per person)",
+   "value": 67.95,
+   "direction": "benefit",
+   "valueAtSource": 41.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 32,51)"
+  },
+  {
+   "row": 223,
+   "description": "Prevent extinction of up to 10 susceptible native species (willingness to pay per person)",
+   "value": 167.38,
+   "direction": "benefit",
+   "valueAtSource": 101.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 78,115)"
+  },
+  {
+   "row": 224,
+   "description": "Restrict losses of susceptible heritage and iconic urban and landscape trees (moderate level - trees affected but death rare) willingness to pay per person",
+   "value": 62.97,
+   "direction": "benefit",
+   "valueAtSource": 38.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 32,45)"
+  },
+  {
+   "row": 225,
+   "description": "Restrict losses of susceptible heritage and iconic urban and landscape trees (low level - slow loss of a few trees) willingness to pay per person",
+   "value": 122.63,
+   "direction": "benefit",
+   "valueAtSource": 74.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 66,87)"
+  },
+  {
+   "row": 226,
+   "description": "Restrict impacts on forests to moderate level (forest canopy intact but with some loss of susceptible trees and plants) willingness to pay per person",
+   "value": 101.09,
+   "direction": "benefit",
+   "valueAtSource": 61.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 55,66)"
+  },
+  {
+   "row": 227,
+   "description": "Restrict impacts on forests to low level (forest canopy intact but contains some sickly trees and plants) willingess to pay per peson",
+   "value": 162.41,
+   "direction": "benefit",
+   "valueAtSource": 98.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 92,103)"
+  },
+  {
+   "row": 228,
+   "description": "Restrict impacts on domestic orchards and ornamentals to moderate level (reduced yield, less resilience, die younger) willingness to pay per person",
+   "value": 71.26,
+   "direction": "benefit",
+   "valueAtSource": 43.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 31,52)"
+  },
+  {
+   "row": 229,
+   "description": "Restrict impacts on domestic orchards and ornamentals to low level (little effect) willingness to pay per person",
+   "value": 99.43,
+   "direction": "benefit",
+   "valueAtSource": 60.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval 48,73)"
+  },
+  {
+   "row": 230,
+   "description": "Restrict diseases spread to moderate level - myrtle rust (most of North Island) willingess to pay per person",
+   "value": 11.6,
+   "direction": "benefit",
+   "valueAtSource": 7.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval -3,17)"
+  },
+  {
+   "row": 231,
+   "description": "Restrict diseases spread to low level - myrtle rust (Raoul Island and Northland) willingness to pay per person",
+   "value": 33.14,
+   "direction": "benefit",
+   "valueAtSource": 20.0,
+   "unit": "Per year",
+   "domain": "Environmental amenity",
+   "domainAtSource": "Environmental Amenity",
+   "party": "non-government",
+   "sector": "Environment",
+   "yearOfData": "2017",
+   "sources": [
+    "Non-market economic evaluation of myrtle rust (2017) AERU. See Table 7, p.29"
+   ],
+   "explanation": "$NZ 2017 Annual Per-Person Average (95% Confidence Interval -2,44)"
+  },
+  {
+   "row": 232,
+   "description": "Adult - 30-150 minutes moderate to vigorous physical activity per week",
+   "value": 885.18,
+   "direction": "benefit",
+   "valueAtSource": 573.1873697360159,
+   "unit": "Per year",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2018",
+   "sources": [
+    "Wellbeing valuation | Sport New Zealand - Ihi Aotearoa"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value. See Annex A, p.14."
+  },
+  {
+   "row": 233,
+   "description": "Adult - 150-300 minutes moderate to vigorous physical activity per week",
+   "value": 1962.92,
+   "direction": "benefit",
+   "valueAtSource": 1271.0642823950197,
+   "unit": "Per year",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2018",
+   "sources": [
+    "Wellbeing valuation | Sport New Zealand - Ihi Aotearoa"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value. See Annex A, p.14."
+  },
+  {
+   "row": 234,
+   "description": "Adult - 300+ minutes moderate to vigorous physical activity per week",
+   "value": 3263.82,
+   "direction": "benefit",
+   "valueAtSource": 2113.443823923044,
+   "unit": "Per year",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2018",
+   "sources": [
+    "Wellbeing valuation | Sport New Zealand - Ihi Aotearoa"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value.  See Annex A, p.14."
+  },
+  {
+   "row": 235,
+   "description": "Adult - Regular volunteering (weekly)",
+   "value": 786.33,
+   "direction": "benefit",
+   "valueAtSource": 630.0,
+   "unit": "Per year",
+   "domain": "Engagement and voice",
+   "domainAtSource": "Engagement and voice",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2022",
+   "sources": [
+    "Sport NZ – wellbeing value methodology note"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value. Value shows wellbeing benefit of volunteering in sport or active recreation on a weekly basis."
+  },
+  {
+   "row": 236,
+   "description": "Adult - Sports club membership",
+   "value": 1143.29,
+   "direction": "benefit",
+   "valueAtSource": 916.0,
+   "unit": "Per year",
+   "domain": "Engagement and voice",
+   "domainAtSource": "Engagement and voice",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2022",
+   "sources": [
+    "Sport NZ – wellbeing value methodology note"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value. Value shows wellbeing benefit of being a member of sports or recreation club (other than a bym or fitness centre)."
+  },
+  {
+   "row": 237,
+   "description": "Adult - Individual Activity (weekly)",
+   "value": 1155.21,
+   "direction": "benefit",
+   "valueAtSource": 925.5453170537804,
+   "unit": "Per year",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2022",
+   "sources": [
+    "Sport NZ – wellbeing value methodology note"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value. Value shows wellbeing benefit of participating in a predominantly individual physical activity."
+  },
+  {
+   "row": 238,
+   "description": "Adult - Group activity (weekly)",
+   "value": 1001.01,
+   "direction": "benefit",
+   "valueAtSource": 802.0,
+   "unit": "Per year",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2022",
+   "sources": [
+    "Sport NZ – wellbeing value methodology note"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value. Value shows wellbeing benefit of participating in a predominantly group physical activity."
+  },
+  {
+   "row": 239,
+   "description": "Adult - Physically active at MOH guidelines",
+   "value": 1837.26,
+   "direction": "benefit",
+   "valueAtSource": 1472.0,
+   "unit": "Per year",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2022",
+   "sources": [
+    "Sport NZ – wellbeing value methodology note"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value.Value shows wellbeing benefit of doing meeting MoH physical activity guidelines (150+ minutes of moderate to vigorous activity a week)."
+  },
+  {
+   "row": 240,
+   "description": "Young People (5-17) Physically active at MOH physical activity guidelines",
+   "value": 1290.57,
+   "direction": "benefit",
+   "valueAtSource": 1034.0,
+   "unit": "Per year",
+   "domain": "Leisure and play",
+   "domainAtSource": "Leisure and play",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2022",
+   "sources": [
+    "Sport NZ – wellbeing value methodology note"
+   ],
+   "explanation": "Subjective wellbeing valuation used to estimate value.  Value shows wellbeing benefit of doing meeting MoH physical activity guidelines for young people (60 mins of moderate to vigorous physical activity on 7 days a week)."
+  },
+  {
+   "row": 241,
+   "description": "WELLBY: one point change in life satisfaction (0-10 scale) - midpoint",
+   "value": 16783.77,
+   "direction": "benefit",
+   "valueAtSource": 16000.0,
+   "unit": "Per year",
+   "domain": "Subjective wellbeing",
+   "domainAtSource": "Subjective wellbeing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "UK Treasury, 2021"
+   ],
+   "explanation": "Do sensitivity analysis. WELLBY is a measure of a 1 point change in life satisfaction on a 10 point life satisfaction scale, per year.  Midpoint estimate between low and high."
+  },
+  {
+   "row": 242,
+   "description": "WELLBY: one point change in life satisfaction (0-10 scale) - low",
+   "value": 7342.9,
+   "direction": "benefit",
+   "valueAtSource": 7000.0,
+   "unit": "Per year",
+   "domain": "Subjective wellbeing",
+   "domainAtSource": "Subjective wellbeing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "UK Treasury, 2021"
+   ],
+   "explanation": "Do sensitivity analysis. WELLBY is a measure of a 1 point change in life satisfaction on a 10 point life satisfaction scale, per year.  Low estimate is based on one QALY divided by 7 life satisfaction steps, consistent with UK methodology."
+  },
+  {
+   "row": 243,
+   "description": "WELLBY: one point change in life satisfaction (0-10 scale) - high",
+   "value": 26224.64,
+   "direction": "benefit",
+   "valueAtSource": 25000.0,
+   "unit": "Per year",
+   "domain": "Subjective wellbeing",
+   "domainAtSource": "Subjective wellbeing",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2025",
+   "sources": [
+    "UK Treasury, 2021",
+    "Minimum wage rates New Zealand"
+   ],
+   "explanation": "Do sensitivity analysis. WELLBY is a measure of a 1 point change in life satisfaction on a 10 point life satisfaction scale, per year.  High estimate is based on minimum New Zealand wage divided by 1.96, consistent with UK methodology."
+  },
+  {
+   "row": 244,
+   "description": "Total health care cost for person with diabetes (average)",
+   "value": -7494.55,
+   "direction": "cost",
+   "valueAtSource": -3100.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2008",
+   "sources": [
+    "Manakau DHB, 2010"
+   ],
+   "explanation": "Table 2. Total health care cost for people with Cardio vascular disease (CVD) or diabetes compared with people without CVD or diabetes (15 years and over) in Counties Manukau District Health Board in 2008 (deaths excluded)"
+  },
+  {
+   "row": 245,
+   "description": "Total health care cost for person without diabetes (average)",
+   "value": -1619.79,
+   "direction": "cost",
+   "valueAtSource": -670.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2008",
+   "sources": [
+    "Manakau DHB, 2010"
+   ],
+   "explanation": "Table 2. Total health care cost for people with Cardio vascular disease (CVD) or diabetes compared with people without CVD or diabetes (15 years and over) in Counties Manukau District Health Board in 2008 (deaths excluded)"
+  },
+  {
+   "row": 246,
+   "description": "Total health care cost for person with cardiovascular disease (average)",
+   "value": -13055.02,
+   "direction": "cost",
+   "valueAtSource": -5400.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2008",
+   "sources": [
+    "Manakau DHB, 2010"
+   ],
+   "explanation": "Table 2. Total health care cost for people with Cardio vascular disease (CVD) or diabetes compared with people without CVD or diabetes (15 years and over) in Counties Manukau District Health Board in 2008 (deaths excluded)"
+  },
+  {
+   "row": 247,
+   "description": "Total health care cost for person without cardiovascular disease (average)",
+   "value": -1619.79,
+   "direction": "cost",
+   "valueAtSource": -670.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2008",
+   "sources": [
+    "Manakau DHB, 2010"
+   ],
+   "explanation": "Table 2. Total health care cost for people with Cardio vascular disease (CVD) or diabetes compared with people without CVD or diabetes (15 years and over) in Counties Manukau District Health Board in 2008 (deaths excluded)"
+  },
+  {
+   "row": 248,
+   "description": "Marginal value of health care savings  - Avoided diabetes",
+   "value": 5874.76,
+   "direction": "benefit",
+   "valueAtSource": 2430.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2008",
+   "sources": [
+    "Manakau DHB, 2010"
+   ],
+   "explanation": "Difference between costs with and without"
+  },
+  {
+   "row": 249,
+   "description": "Marginal value of health care savings - Avoided cardiovascular disease",
+   "value": 11435.23,
+   "direction": "benefit",
+   "valueAtSource": 4730.0,
+   "unit": "Per year",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2008",
+   "sources": [
+    "Manakau DHB, 2010"
+   ],
+   "explanation": "Difference between costs with and without"
+  },
+  {
+   "row": 250,
+   "description": "Ambulance call out",
+   "value": -1325.78,
+   "direction": "cost",
+   "valueAtSource": -800.0,
+   "unit": "Per incident",
+   "domain": "Health",
+   "domainAtSource": "Health",
+   "party": "government",
+   "sector": "Health",
+   "yearOfData": "2017",
+   "sources": [
+    "St John Ambulance, 2017"
+   ],
+   "explanation": "Emergency callout."
+  },
+  {
+   "row": 251,
+   "description": "Violent offences",
+   "value": -29648.51,
+   "direction": "cost",
+   "valueAtSource": -8910.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "Marked as Non-Government as over 70% private cost"
+  },
+  {
+   "row": 252,
+   "description": "Sexual offences",
+   "value": -240016.54,
+   "direction": "cost",
+   "valueAtSource": -72130.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "Marked as Non-Government as over 70% private cost"
+  },
+  {
+   "row": 253,
+   "description": "Robbery",
+   "value": -76866.52,
+   "direction": "cost",
+   "valueAtSource": -23100.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "0"
+  },
+  {
+   "row": 254,
+   "description": "Burglary",
+   "value": -23492.54,
+   "direction": "cost",
+   "valueAtSource": -7060.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "Marked as Non-Government as over 70% private cost"
+  },
+  {
+   "row": 255,
+   "description": "Theft",
+   "value": -4325.82,
+   "direction": "cost",
+   "valueAtSource": -1300.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "Marked as Non-Government as over 70% private cost"
+  },
+  {
+   "row": 256,
+   "description": "Property damage",
+   "value": -7187.52,
+   "direction": "cost",
+   "valueAtSource": -2160.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "Marked as Non-Government as over 70% private cost"
+  },
+  {
+   "row": 257,
+   "description": "Fraud",
+   "value": -55403.79,
+   "direction": "cost",
+   "valueAtSource": -16650.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "Marked as Non-Government as over 70% private cost"
+  },
+  {
+   "row": 258,
+   "description": "Drug offences",
+   "value": -19233.27,
+   "direction": "cost",
+   "valueAtSource": -5780.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "0"
+  },
+  {
+   "row": 259,
+   "description": "Serious traffic",
+   "value": -103852.99,
+   "direction": "cost",
+   "valueAtSource": -31210.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "non-government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "Marked as Non-Government as over 70% private cost"
+  },
+  {
+   "row": 260,
+   "description": "All other offences",
+   "value": -7453.72,
+   "direction": "cost",
+   "valueAtSource": -2240.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Justice",
+   "yearOfData": "2003",
+   "sources": [
+    "Treasury, 2006"
+   ],
+   "explanation": "0"
+  },
+  {
+   "row": 261,
+   "description": "Cost per hour of police time",
+   "value": -152.43,
+   "direction": "cost",
+   "valueAtSource": -82.0,
+   "unit": "Per hour",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Police",
+   "yearOfData": "2015",
+   "sources": [
+    "NZ Police provided update from  2005 Health report"
+   ],
+   "explanation": "0"
+  },
+  {
+   "row": 262,
+   "description": "Marginal cost of keeping a sentenced inmate in prison (estimated)",
+   "value": -211349.63,
+   "direction": "cost",
+   "valueAtSource": -201480.0,
+   "unit": "Per year",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Corrections",
+   "yearOfData": "2025",
+   "sources": [
+    "Department of Corrections, 2025"
+   ],
+   "explanation": "Page 40 of report, Daily average value of $552 annualised (x 365)"
+  },
+  {
+   "row": 263,
+   "description": "Marginal cost of administering an extended supervision sentence (estimated)",
+   "value": -49391.49,
+   "direction": "cost",
+   "valueAtSource": -47085.0,
+   "unit": "Per year",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Corrections",
+   "yearOfData": "2025",
+   "sources": [
+    "Department of Corrections, 2025"
+   ],
+   "explanation": "Page 40 of report, Daily average value of $129 annualised (x 365) [value for extended supervision used here."
+  },
+  {
+   "row": 264,
+   "description": "Marginal cost of 2-3 months supervised residential care for juvenile offenders (estimated)",
+   "value": -113844.04,
+   "direction": "cost",
+   "valueAtSource": -27000.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Justice",
+   "yearOfData": "1999",
+   "sources": [
+    "Ministry of Social Development and Ministry of Justice, 2002"
+   ],
+   "explanation": "Page 18 of report"
+  },
+  {
+   "row": 265,
+   "description": "Cost of diversionary response for a low-risk youth offender (warning or referral to Police Youth Aid)",
+   "value": -4638.09,
+   "direction": "cost",
+   "valueAtSource": -1100.0,
+   "unit": "Per incident",
+   "domain": "Safety",
+   "domainAtSource": "Safety",
+   "party": "government",
+   "sector": "Justice",
+   "yearOfData": "1999",
+   "sources": [
+    "Ministry of Social Development and Ministry of Justice, 2002"
+   ],
+   "explanation": "Page 18 of report"
+  },
+  {
+   "row": 266,
+   "description": "Expenditure per international student (all types - gross)",
+   "value": 54713.46,
+   "direction": "benefit",
+   "valueAtSource": 31014.968906271602,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2016",
+   "sources": [
+    "Infometrics, 2016"
+   ],
+   "explanation": "Mean living costs plus mean tuition fees less mean New Zealand earnings (gross)"
+  },
+  {
+   "row": 267,
+   "description": "Expenditure per international student (all types - net)",
+   "value": 46303.23,
+   "direction": "benefit",
+   "valueAtSource": 26247.530146443005,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2016",
+   "sources": [
+    "Infometrics, 2016"
+   ],
+   "explanation": "Mean living costs plus mean tuition fees less mean New Zealand earnings (net of indirect taxes, used vehicles and imports)"
+  },
+  {
+   "row": 268,
+   "description": "Expenditure per international student (all types - total contribution to GDP)",
+   "value": 76727.37,
+   "direction": "benefit",
+   "valueAtSource": 43493.81621850174,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2016",
+   "sources": [
+    "Infometrics, 2016"
+   ],
+   "explanation": "Total contribution to GDP - includes multipliers capturing upstream and downstream effects of spending by students"
+  },
+  {
+   "row": 269,
+   "description": "Expenditure per international student (university - gross)",
+   "value": 71410.7,
+   "direction": "benefit",
+   "valueAtSource": 40480.0,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2016",
+   "sources": [
+    "Infometrics, 2016"
+   ],
+   "explanation": "Mean living costs plus mean tuition fees less mean New Zealand earnings (gross)"
+  },
+  {
+   "row": 270,
+   "description": "Expenditure per international student (university - net)",
+   "value": 61362.99,
+   "direction": "benefit",
+   "valueAtSource": 34784.3371099185,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2016",
+   "sources": [
+    "Infometrics, 2016"
+   ],
+   "explanation": "Mean living costs plus mean tuition fees less mean New Zealand earnings (net of indirect taxes, used vehicles and imports)"
+  },
+  {
+   "row": 271,
+   "description": "Expenditure per international student (university - total contribution to GDP)",
+   "value": 98811.95,
+   "direction": "benefit",
+   "valueAtSource": 56012.7211290002,
+   "unit": "Per year",
+   "domain": "Income, consumption and wealth",
+   "domainAtSource": "Income, consumption and wealth",
+   "party": "non-government",
+   "sector": "Private Impact",
+   "yearOfData": "2016",
+   "sources": [
+    "Infometrics, 2016"
+   ],
+   "explanation": "Total contribution to GDP - includes multipliers capturing upstream and downstream effects of spending by students"
+  }
+ ]
+}

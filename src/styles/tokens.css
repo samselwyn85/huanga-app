@@ -1,0 +1,249 @@
+/* ============================================================
+   Huanga design system — locked at Stage 1.
+
+   Structure derived from drupalvswordpress.com: geometric sans,
+   extreme weight contrast, tight negative tracking on large type,
+   near-monochrome with a single accent, generous space, hairline
+   rules rather than floating cards.
+
+   Adapted for a working tool rather than a marketing page:
+   light ground (a proposal takes ninety minutes, not ninety
+   seconds), body copy at 300 rather than 200 so it stays legible
+   at 15px, and money set in a slab with tabular figures because
+   in this tool the numbers are the product.
+
+   Accent: pounamu.
+   ============================================================ */
+
+/* ---------------- light: the complete palette ---------------- */
+:root {
+  /* neutrals — a cool off-white with a faint green bias, chosen
+     deliberately against the warm cream that reads as templated */
+  --ground: #f6f8f7;
+  --sheet: #ffffff;
+  --ink: #131615;
+  --muted: #69706e;
+  --faint: #98a09d;
+  --line: #e2e6e4;
+  --line-strong: #cbd2cf;
+
+  /* accent — pounamu. Carries the money figure, the active step,
+     focus rings. Nothing else. */
+  --accent: #046a4e;
+  --accent-tint: #e7f1ec;
+  --accent-ink: #ffffff; /* text sitting on --accent */
+
+  /* semantic — separate from the accent, never decorative */
+  --warn-ink: #7a5200;
+  --warn-bg: #fbf3e0;
+  --warn-line: #e8d5a4;
+  --stop-ink: #8f2a1b;
+  --stop-bg: #fbecea;
+  --stop-line: #edc4bc;
+
+  --shadow: 0 1px 2px rgba(19, 22, 21, 0.05);
+  --radius: 4px;
+  --radius-pill: 100px;
+
+  /* type */
+  --font-ui: Poppins, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+    Arial, sans-serif;
+  --font-money: "Roboto Slab", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  color-scheme: light;
+}
+
+/* ---------------- dark: system default, no stamp ----------------
+   Guarded so an explicit light choice still beats a dark OS. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #0f1211;
+    --sheet: #171b1a;
+    --ink: #edefee;
+    --muted: #9ba3a0;
+    --faint: #6e7673;
+    --line: #282e2c;
+    --line-strong: #3a4240;
+
+    --accent: #3dd39e;
+    --accent-tint: #12261f;
+    --accent-ink: #0f1211;
+
+    --warn-ink: #e8c271;
+    --warn-bg: #241e10;
+    --warn-line: #4a3d1c;
+    --stop-ink: #f0a292;
+    --stop-bg: #2a1512;
+    --stop-line: #4d241d;
+
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    color-scheme: dark;
+  }
+}
+
+/* ---------------- dark: explicit toggle wins over a light OS ---- */
+:root[data-theme="dark"] {
+  --ground: #0f1211;
+  --sheet: #171b1a;
+  --ink: #edefee;
+  --muted: #9ba3a0;
+  --faint: #6e7673;
+  --line: #282e2c;
+  --line-strong: #3a4240;
+
+  --accent: #3dd39e;
+  --accent-tint: #12261f;
+  --accent-ink: #0f1211;
+
+  --warn-ink: #e8c271;
+  --warn-bg: #241e10;
+  --warn-line: #4a3d1c;
+  --stop-ink: #f0a292;
+  --stop-bg: #2a1512;
+  --stop-line: #4d241d;
+
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
+
+/* ---------------- base ---------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100dvh;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+}
+
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------------- type roles ---------------- */
+.u-label {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.u-lead {
+  font-weight: 200;
+  font-size: clamp(1.0625rem, 2.2vw, 1.3rem);
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+.u-money {
+  font-family: var(--font-money);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.u-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  text-wrap: balance;
+  margin: 0;
+}
+
+/* ---------------- print ----------------
+   The report is the deliverable. Force a light document regardless
+   of the viewer's theme, and let the shell unlock its height. */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  :root,
+  :root[data-theme="dark"] {
+    --ground: #ffffff;
+    --sheet: #ffffff;
+    --ink: #111111;
+    --muted: #444444;
+    --faint: #666666;
+    --line: #cccccc;
+    --line-strong: #999999;
+    --accent: #04563f;
+    --accent-tint: #eef4f1;
+    --accent-ink: #ffffff;
+    --shadow: none;
+    color-scheme: light;
+  }
+
+  html,
+  body,
+  #root {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: revert !important;
+  }
+
+  .print-page {
+    break-after: page;
+  }
+
+  .print-page:last-child {
+    break-after: auto;
+  }
+}
+
+.print-only {
+  display: none;
+}

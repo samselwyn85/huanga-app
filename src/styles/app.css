@@ -1,0 +1,384 @@
+@import "./fonts.css";
+@import "./tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Components.
+
+   Semantic classes rather than long utility strings, because the
+   repeated pieces of this interface — the sheet, the row, the
+   figure, the flag — are a small fixed vocabulary, and naming them
+   keeps the JSX readable.
+   ============================================================ */
+
+@layer components {
+  /* ---------------------------------------------------------- shell */
+  .shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    background: var(--ground);
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 60rem;
+    margin: 0 auto;
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: color-mix(in srgb, var(--ground) 90%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .brandmark {
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    font-size: 1.15rem;
+  }
+
+  /* ---------------------------------------------------------- steps */
+  .steps {
+    display: flex;
+    gap: 0.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .steps::-webkit-scrollbar {
+    display: none;
+  }
+
+  .step {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+    padding: 0.85rem 0.9rem;
+    font-size: 13px;
+    color: var(--faint);
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+  }
+  .step:hover:not(:disabled) {
+    color: var(--ink);
+  }
+  .step:disabled {
+    cursor: default;
+    opacity: 0.55;
+  }
+  .step .n {
+    font-family: var(--font-money);
+    font-size: 11px;
+    font-weight: 700;
+    width: 19px;
+    height: 19px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line-strong);
+    border-radius: 50%;
+    color: var(--faint);
+  }
+  .step[aria-current="step"] {
+    color: var(--ink);
+    font-weight: 500;
+    border-bottom-color: var(--accent);
+  }
+  .step[aria-current="step"] .n {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .step.done {
+    color: var(--muted);
+  }
+  .step.done .n {
+    border-color: var(--muted);
+    color: var(--muted);
+  }
+
+  /* ---------------------------------------------------------- sheet */
+  .sheet {
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .sheet-pad {
+    padding: clamp(1.25rem, 3.5vw, 2.25rem);
+  }
+
+  .stack {
+    display: grid;
+    gap: 1.5rem;
+  }
+  .stack-sm {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .stack-xs {
+    display: grid;
+    gap: 0.35rem;
+  }
+
+  /* ---------------------------------------------------------- figure */
+  .figure {
+    font-family: var(--font-money);
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 0.92;
+    font-size: clamp(3rem, 10vw, 5.5rem);
+    color: var(--accent);
+  }
+  .figure-sm {
+    font-family: var(--font-money);
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+  }
+
+  /* ---------------------------------------------------------- fields */
+  .field {
+    display: grid;
+    gap: 0.35rem;
+  }
+  .field > label,
+  .field-label {
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .field-help {
+    font-size: 12px;
+    color: var(--faint);
+    line-height: 1.5;
+  }
+
+  .input,
+  .select,
+  .textarea {
+    font: inherit;
+    width: 100%;
+    color: var(--ink);
+    background: var(--sheet);
+    border: 1px solid var(--line-strong);
+    border-radius: 3px;
+    padding: 0.55rem 0.7rem;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .input:hover,
+  .select:hover,
+  .textarea:hover {
+    border-color: var(--muted);
+  }
+  .input:focus,
+  .select:focus,
+  .textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-tint);
+  }
+  .input-num {
+    font-family: var(--font-money);
+    font-variant-numeric: tabular-nums;
+    font-size: 1.05rem;
+  }
+  .textarea {
+    min-height: 5.5rem;
+    resize: vertical;
+    line-height: 1.55;
+  }
+
+  /* ---------------------------------------------------------- buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font: inherit;
+    font-size: 13.5px;
+    font-weight: 500;
+    min-height: 2.6rem;
+    padding: 0 1.1rem;
+    border-radius: 3px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
+    cursor: pointer;
+    transition: opacity 0.15s;
+  }
+  .btn:hover {
+    opacity: 0.88;
+  }
+  .btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
+  .btn-ghost:hover {
+    border-color: var(--muted);
+    opacity: 1;
+  }
+  .btn-quiet {
+    display: inline-flex;
+    align-items: center;
+    background: none;
+    border: 0;
+    color: var(--muted);
+    padding: 0.25rem 0.4rem;
+    /* Still reads as a text link, but big enough to hit with a thumb. */
+    min-height: 2.5rem;
+    font-size: 12.5px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+  .btn-quiet:hover {
+    color: var(--ink);
+  }
+
+  /* ---------------------------------------------------------- chips */
+  .chip {
+    font: inherit;
+    font-size: 13px;
+    text-align: left;
+    color: var(--muted);
+    background: var(--sheet);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-pill);
+    padding: 0.45rem 0.9rem;
+    min-height: 2.4rem;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+  .chip:hover {
+    border-color: var(--muted);
+    color: var(--ink);
+  }
+  .chip[aria-pressed="true"] {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-tint);
+    font-weight: 500;
+  }
+
+  /* ---------------------------------------------------------- rows */
+  .rows {
+    display: grid;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.4rem 1.5rem;
+    align-items: baseline;
+    padding: 0.8rem 0;
+    border-top: 1px solid var(--line);
+  }
+  .row:first-child {
+    border-top: 0;
+  }
+  .row-v {
+    font-family: var(--font-money);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  /* ---------------------------------------------------------- flags */
+  .flag {
+    display: grid;
+    gap: 0.3rem;
+    border-left: 2px solid var(--warn-line);
+    background: var(--warn-bg);
+    color: var(--warn-ink);
+    padding: 0.75rem 0.9rem;
+    border-radius: 0 3px 3px 0;
+  }
+  .flag-stop {
+    border-left-color: var(--stop-line);
+    background: var(--stop-bg);
+    color: var(--stop-ink);
+  }
+  .flag-note {
+    border-left-color: var(--line-strong);
+    background: color-mix(in srgb, var(--ground) 60%, var(--sheet));
+    color: var(--muted);
+  }
+  .flag-t {
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .flag-b {
+    font-size: 12.5px;
+    line-height: 1.55;
+    opacity: 0.94;
+  }
+  .flag-c {
+    font-size: 11px;
+    opacity: 0.7;
+    line-height: 1.5;
+  }
+
+  /* ---------------------------------------------------------- bars */
+  .meter {
+    position: relative;
+    height: 5px;
+    background: var(--line);
+    border-radius: 3px;
+  }
+  .meter-span {
+    position: absolute;
+    inset-block: 0;
+    background: var(--accent-tint);
+    border-radius: 3px;
+  }
+  .meter-pt {
+    position: absolute;
+    top: -4px;
+    width: 3px;
+    height: 13px;
+    background: var(--accent);
+    border-radius: 1px;
+  }
+
+  .split-bar {
+    display: flex;
+    height: 6px;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  /* ---------------------------------------------------------- misc */
+  .divider {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 0;
+  }
+  .scrollx {
+    overflow-x: auto;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+}
