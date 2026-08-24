@@ -86,13 +86,24 @@ export default function Project() {
               style={{
                 display: "grid",
                 gap: ".75rem",
-                gridTemplateColumns: "minmax(10rem, 2fr) minmax(8rem, 1fr) minmax(9rem, 1fr) auto",
+                gridTemplateColumns: "minmax(9rem, 2fr) minmax(7rem, 1fr) minmax(8rem, 1fr) minmax(6rem, .7fr) auto",
                 alignItems: "end",
               }}
             >
               <TextField label="What is it?" value={inv.name} placeholder="e.g. MDF grant" onChange={(name) => updateInvestment(inv.id, { name })} />
               <NumberField label="How much?" value={inv.amount} min={0} onChange={(amount) => updateInvestment(inv.id, { amount })} />
               <SelectField label="Kind" value={inv.kind} onChange={(kind) => updateInvestment(inv.id, { kind: kind as typeof inv.kind })} options={KINDS} />
+              {core.horizonYears > 1 ? (
+                <SelectField
+                  label="When?"
+                  value={String(inv.year)}
+                  onChange={(year) => updateInvestment(inv.id, { year: Number(year) })}
+                  options={Array.from({ length: Math.min(core.horizonYears, 10) }, (_, i) => ({
+                    value: String(i),
+                    label: i === 0 ? "Year 1" : `Year ${i + 1}`,
+                  }))}
+                />
+              ) : null}
               <button
                 type="button"
                 className="btn-quiet"
@@ -111,6 +122,35 @@ export default function Project() {
           <button type="button" className="btn btn-ghost" onClick={addInvestment}>
             Add another
           </button>
+        </div>
+      </Sheet>
+
+      <Sheet className="stack">
+        <div className="stack-xs">
+          <Label>How to count it</Label>
+          <Help>Sensible defaults. Change them only if your project genuinely differs.</Help>
+        </div>
+        <div style={{ display: "grid", gap: "1.1rem", gridTemplateColumns: "repeat(auto-fit, minmax(16rem, 1fr))" }}>
+          <NumberField
+            label="How many years should we look ahead?"
+            help="Long enough to capture the change, short enough to defend. Ten is usual."
+            value={core.horizonYears}
+            min={1}
+            max={50}
+            step={1}
+            suffix="years"
+            onChange={(horizonYears) => patch({ horizonYears })}
+          />
+          <SelectField
+            label="What kind of project is this?"
+            help="Treasury discounts social projects at 2% and commercial ventures at 8%. Both are tested either way."
+            value={core.basis}
+            onChange={(basis) => patch({ basis: basis as typeof core.basis })}
+            options={[
+              { value: "nonCommercial", label: "Community or social — 2%" },
+              { value: "commercial", label: "Commercial venture — 8%" },
+            ]}
+          />
         </div>
       </Sheet>
 

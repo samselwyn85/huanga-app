@@ -147,7 +147,7 @@ export default function Return() {
                   <div className="row" key={i}>
                     <div className="stack-xs">
                       <strong>{g.name}</strong>
-                      <span className="field-help">{g.parts.join(" · ")}</span>
+                      <span className="field-help">{g.parts.length === 1 && g.parts[0] === g.name ? "" : g.parts.join(" · ")}</span>
                     </div>
                     <span className="row-v">{moneyShort(g.pv)}</span>
                   </div>

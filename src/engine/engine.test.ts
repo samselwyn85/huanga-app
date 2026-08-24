@@ -5,6 +5,7 @@ import { calculate, findRow, keepFactor, unitValueFor } from "./calculate";
 import { discountFactor } from "./discount";
 import { checkProposal } from "./flags";
 import { reverseAnalysis, sensitivity } from "./sensitivity";
+import { search } from "../librarySearch";
 import type { CbaxLibrary, OutcomeLine, Proposal } from "./types";
 
 const library = raw as unknown as CbaxLibrary;
@@ -324,5 +325,60 @@ describe("Treasury checks", () => {
     const p = proposal({ investments: [], outcomes: [line({ quantity: 0, durationYears: 10 })] });
     const flags = checkProposal(p, calculate(p, library), library);
     expect(flags[0].severity).toBe("stop");
+  });
+});
+
+// ------------------------------------------------------------------ library
+
+describe("finding a value in Treasury's words when you don't know them", () => {
+  it("finds benefits from the words people actually use", () => {
+    for (const q of ["dole", "winz", "benefit"]) {
+      const hits = search(q);
+      expect(hits.length, q).toBeGreaterThan(0);
+      expect(hits.some((h) => /jobseeker|supported living|allowance/i.test(h.description)), q).toBe(true);
+    }
+  });
+
+  it("finds crime, housing and health without Treasury's vocabulary", () => {
+    expect(search("crime").some((h) => /offence|victim|burglary/i.test(h.description))).toBe(true);
+    expect(search("damp house").some((h) => /mould|cold/i.test(h.description))).toBe(true);
+    expect(search("doctor").some((h) => /GP visit/i.test(h.description))).toBe(true);
+    expect(search("kaumātua").some((h) => /aged residential|superannuation/i.test(h.description))).toBe(true);
+  });
+
+  it("reaches values no pack covers", () => {
+    const packRows = new Set([74, 77, 114, 82, 118, 86, 24, 176, 187, 189, 182, 174, 171, 184, 239, 240, 194, 202]);
+    expect(search("reoffending").some((h) => !packRows.has(h.row))).toBe(true);
+    expect(search("road crash").some((h) => !packRows.has(h.row))).toBe(true);
+  });
+
+  it("stays quiet rather than guessing", () => {
+    expect(search("a")).toHaveLength(0);
+    expect(search("zzzzqqq")).toHaveLength(0);
+  });
+});
+
+describe("hand-added lines", () => {
+  it("asks for a source when someone uses their own figure", () => {
+    const p = proposal({
+      outcomes: [line({ proxy: { kind: "custom", label: "Margin", value: 50_000, party: "non-government", source: "" } })],
+    });
+    expect(checkProposal(p, calculate(p, library), library).some((f) => f.id.startsWith("custom-no-source"))).toBe(true);
+  });
+
+  it("lets a commercial proposal be discounted at 8%", () => {
+    const p = proposal({ basis: "commercial", outcomes: [line({ durationYears: 5 })] });
+    const r = calculate(p, library);
+    expect(r.rate).toBe(0.08);
+    expect(r.alternateRate).toBe(0.02);
+    expect(r.alternate.ratio).toBeGreaterThan(r.ratio);
+  });
+
+  it("subtracts a disbenefit from the total rather than ignoring it", () => {
+    const good = line({ id: "g", proxy: { kind: "cbax", row: 114 }, quantity: 5 });
+    const bad = line({ id: "b", proxy: { kind: "cbax", row: 24 }, quantity: 5, polarity: "disbenefit" });
+    const withBad = calculate(proposal({ outcomes: [good, bad] }), library);
+    const without = calculate(proposal({ outcomes: [good] }), library);
+    expect(withBad.benefitsPv).toBeLessThan(without.benefitsPv);
   });
 });

@@ -142,7 +142,7 @@ export default function Report() {
                 <td style={{ ...cell, fontSize: "0.74rem", width: "38%" }}>
                   <strong>{g.name}</strong>
                 </td>
-                <td style={{ ...cell, color: "var(--muted)" }}>{g.parts.join(" · ")}</td>
+                <td style={{ ...cell, color: "var(--muted)" }}>{g.parts.length === 1 && g.parts[0] === g.name ? "" : g.parts.join(" · ")}</td>
                 <td className="u-money" style={{ ...cell, fontSize: "0.74rem", textAlign: "right", whiteSpace: "nowrap" }}>
                   {moneyShort(g.pv)}
                 </td>

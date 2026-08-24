@@ -232,6 +232,7 @@ interface Store {
   setOverride: (lineId: string, patch: Partial<OutcomeLine>) => void;
   clearOverrides: () => void;
   addExtraLine: (line: OutcomeLine) => void;
+  updateExtraLine: (id: string, patch: Partial<OutcomeLine>) => void;
   removeExtraLine: (id: string) => void;
   addInvestment: () => void;
   updateInvestment: (id: string, patch: Partial<Investment>) => void;
@@ -302,6 +303,14 @@ export const useStore = create<Store>((set, get) => {
     clearOverrides: () => set((s) => commit({ ...s.core, overrides: {} })),
 
     addExtraLine: (line) => set((s) => commit({ ...s.core, extraLines: [...s.core.extraLines, line] })),
+
+    updateExtraLine: (id, patch) =>
+      set((s) =>
+        commit({
+          ...s.core,
+          extraLines: s.core.extraLines.map((l) => (l.id === id ? { ...l, ...patch } : l)),
+        }),
+      ),
 
     removeExtraLine: (id) =>
       set((s) => commit({ ...s.core, extraLines: s.core.extraLines.filter((l) => l.id !== id) })),

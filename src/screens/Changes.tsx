@@ -1,4 +1,5 @@
 import { PACKS, type Answers, type PackField } from "../packs";
+import Library from "./Library";
 import { useStore } from "../store";
 import { Help, Label, NumberField, ScreenHead, SelectField, Sheet, TextField } from "../ui";
 
@@ -95,6 +96,8 @@ export default function Changes() {
           <p className="field-help">Nothing ticked yet. Start with the one your project is most obviously for.</p>
         </Sheet>
       ) : null}
+
+      <Library />
 
       <Sheet className="stack">
         <div className="stack-xs">
