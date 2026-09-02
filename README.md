@@ -2,6 +2,8 @@
 
 **Use it: https://samselwyn85.github.io/huanga-app/**
 
+**Guide for the team: https://samselwyn85.github.io/huanga-app/guide.html**
+
 Work out what a project is worth, in dollars anyone can check.
 
 Plain questions on the surface — how many jobs, how many homes, how many hectares — matched underneath to the Treasury's published CBAx impact values. No login, no server, nothing you type leaves the device.

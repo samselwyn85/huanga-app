@@ -10,6 +10,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "data": "python tools/build_cbax.py data/cbax-model-oct25.xlsx",
+    "guide": "python tools/build_guide.py",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },

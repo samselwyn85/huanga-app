@@ -44,6 +44,14 @@ jobs:
       - name: Fail if the committed CBAx data has drifted
         run: git diff --exit-code -- src/data/cbax.json
 
+      # The team guide is assembled from docs/ plus the embedded fonts, so the
+      # committed copy must match its source too.
+      - name: Rebuild the team guide
+        run: python3 tools/build_guide.py
+
+      - name: Fail if the committed guide has drifted
+        run: git diff --exit-code -- public/guide.html
+
       - name: Build
         run: npm run build
 

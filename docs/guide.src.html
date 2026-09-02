@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en-NZ">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Using Huanga</title>
+    <meta
+      name="description"
+      content="A short guide to Huanga: working out what a project is worth using published Treasury values."
+    />
+    <meta name="theme-color" content="#046a4e" />
+    <style>
+      /* <!--FONTS--> is replaced at build time by tools/build_guide.py with the
+         same embedded typefaces the tool uses, so this file works offline. */
+      /*<!--FONTS-->*/
+
+      /* ============================================================
+         Huanga's design system, at document scale.
+
+         The tool is an instrument; this is a manual. Same palette, same
+         faces, more air and a larger type scale — premium here means
+         precision and space rather than decoration.
+         ============================================================ */
+
+      :root {
+        --ground: #f6f8f7;
+        --sheet: #ffffff;
+        --ink: #131615;
+        --muted: #666d6b;
+        --faint: #949c99;
+        --line: #e2e6e4;
+        --line-strong: #cbd2cf;
+        --accent: #046a4e;
+        --accent-tint: #e7f1ec;
+        --accent-ink: #ffffff;
+        --warn-ink: #744d00;
+        --warn-bg: #fbf3e0;
+        --warn-line: #e3ce9c;
+        --font-ui: Poppins, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        --font-fig: "Roboto Slab", Georgia, "Times New Roman", serif;
+        --measure: 34rem;
+        color-scheme: light;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --ground: #0f1211;
+          --sheet: #171b1a;
+          --ink: #edefee;
+          --muted: #a0a8a5;
+          --faint: #6e7673;
+          --line: #282e2c;
+          --line-strong: #3a4240;
+          --accent: #3dd39e;
+          --accent-tint: #12261f;
+          --accent-ink: #0f1211;
+          --warn-ink: #e8c271;
+          --warn-bg: #241e10;
+          --warn-line: #4a3d1c;
+          color-scheme: dark;
+        }
+      }
+
+      :root[data-theme="dark"] {
+        --ground: #0f1211;
+        --sheet: #171b1a;
+        --ink: #edefee;
+        --muted: #a0a8a5;
+        --faint: #6e7673;
+        --line: #282e2c;
+        --line-strong: #3a4240;
+        --accent: #3dd39e;
+        --accent-tint: #12261f;
+        --accent-ink: #0f1211;
+        --warn-ink: #e8c271;
+        --warn-bg: #241e10;
+        --warn-line: #4a3d1c;
+        color-scheme: dark;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+      body {
+        margin: 0;
+        background: var(--ground);
+        color: var(--ink);
+        font-family: var(--font-ui);
+        font-weight: 300;
+        font-size: 16px;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      /* ---------------- type roles ---------------- */
+      h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.035em; line-height: 1.12; text-wrap: balance; }
+      h1 { font-size: clamp(2.6rem, 7vw, 4rem); letter-spacing: -0.048em; }
+      h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); }
+      h3 { font-size: 1.05rem; font-weight: 600; letter-spacing: -0.012em; }
+      p { margin: 0; }
+      strong { font-weight: 500; color: var(--ink); }
+      em { font-style: normal; color: var(--muted); }
+
+      .label {
+        margin: 0;
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--faint);
+      }
+      .lead {
+        font-weight: 200;
+        font-size: clamp(1.15rem, 2.6vw, 1.5rem);
+        line-height: 1.45;
+        color: var(--muted);
+        max-width: 30ch;
+      }
+      .small { font-size: 14px; color: var(--muted); line-height: 1.65; }
+      .fig { font-family: var(--font-fig); font-variant-numeric: tabular-nums; }
+
+      a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+      a:focus-visible, summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+
+      /* ---------------- masthead ---------------- */
+      .masthead {
+        background: var(--sheet);
+        border-bottom: 1px solid var(--line);
+      }
+      .masthead-in {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: clamp(3rem, 9vw, 6rem) clamp(1.25rem, 5vw, 3rem) clamp(2.25rem, 5vw, 3.5rem);
+        display: grid;
+        gap: 1.5rem;
+      }
+      .rule-accent {
+        width: 3.5rem;
+        height: 2px;
+        background: var(--accent);
+      }
+      .linkbox {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.5rem 1rem;
+        border: 1px solid var(--accent);
+        background: var(--accent-tint);
+        border-radius: 4px;
+        padding: 0.85rem 1.15rem;
+        justify-self: start;
+      }
+      .linkbox a { font-weight: 500; word-break: break-word; }
+
+      /* ---------------- the manual layout ---------------- */
+      .page {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: 0 clamp(1.25rem, 5vw, 3rem);
+        display: grid;
+        gap: clamp(2rem, 5vw, 4rem);
+        grid-template-columns: 1fr;
+      }
+      @media (min-width: 62rem) {
+        .page { grid-template-columns: 12rem minmax(0, 1fr); }
+      }
+
+      /* contents rail */
+      .rail { display: none; }
+      @media (min-width: 62rem) {
+        .rail {
+          display: block;
+          position: sticky;
+          top: 0;
+          align-self: start;
+          padding-top: clamp(3rem, 6vw, 4.5rem);
+        }
+        .rail ol {
+          margin: 0.9rem 0 0;
+          padding: 0;
+          list-style: none;
+          display: grid;
+          gap: 0.55rem;
+          border-left: 1px solid var(--line);
+        }
+        .rail a {
+          display: block;
+          padding: 0.1rem 0 0.1rem 0.85rem;
+          margin-left: -1px;
+          border-left: 1px solid transparent;
+          font-size: 13px;
+          color: var(--muted);
+          text-decoration: none;
+          line-height: 1.35;
+        }
+        .rail a:hover { color: var(--ink); border-left-color: var(--line-strong); }
+        .rail a.here { color: var(--accent); border-left-color: var(--accent); font-weight: 500; }
+      }
+
+      main {
+        display: grid;
+        gap: clamp(3rem, 7vw, 5.5rem);
+        padding: clamp(3rem, 6vw, 4.5rem) 0 2rem;
+        min-width: 0;
+      }
+      section { display: grid; gap: 1.15rem; scroll-margin-top: 2rem; }
+      section > p, section > .lead, section > ul, section > dl { max-width: var(--measure); }
+      .sec-head { display: grid; gap: 0.5rem; }
+
+      /* ---------------- surfaces ---------------- */
+      .sheet {
+        background: var(--sheet);
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: clamp(1.25rem, 3.5vw, 1.9rem);
+        display: grid;
+        gap: 1rem;
+      }
+
+      .warn, .note {
+        display: grid;
+        gap: 0.45rem;
+        padding: 1.1rem 1.3rem;
+        border-radius: 0 4px 4px 0;
+        max-width: var(--measure);
+      }
+      .warn { border-left: 3px solid var(--warn-line); background: var(--warn-bg); color: var(--warn-ink); }
+      .note { border-left: 3px solid var(--accent); background: var(--accent-tint); }
+      .warn strong { color: inherit; font-weight: 600; }
+      .note strong { color: var(--accent); font-weight: 600; }
+      .note p { color: var(--muted); }
+
+      /* ---------------- the three steps ---------------- */
+      .steps { display: grid; gap: 0; }
+      .step {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 0 1.25rem;
+        padding: 2rem 0;
+        border-top: 1px solid var(--line);
+      }
+      .step:first-child { border-top: 0; padding-top: 0.5rem; }
+      .step .n {
+        font-family: var(--font-fig);
+        font-weight: 700;
+        font-size: 13px;
+        width: 2rem;
+        height: 2rem;
+        display: grid;
+        place-items: center;
+        background: var(--accent);
+        color: var(--accent-ink);
+        border-radius: 50%;
+        grid-row: span 2;
+      }
+      .step h3 { align-self: center; }
+      .step .body { display: grid; gap: 0.85rem; padding-top: 0.85rem; max-width: var(--measure); }
+
+      /* ---------------- lists ---------------- */
+      ul.clean { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.6rem; }
+      ul.clean li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.75rem; align-items: baseline; }
+      ul.clean li::before {
+        content: "";
+        width: 5px;
+        height: 5px;
+        border-radius: 1px;
+        background: var(--line-strong);
+        transform: translateY(-2px);
+      }
+
+      dl { margin: 0; display: grid; gap: 1.1rem; }
+      dt { font-weight: 500; }
+      dd { margin: 0.15rem 0 0; color: var(--muted); font-size: 15px; }
+
+      .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .chip {
+        font-size: 12.5px;
+        color: var(--muted);
+        border: 1px solid var(--line-strong);
+        border-radius: 100px;
+        padding: 0.32rem 0.8rem;
+      }
+
+      kbd {
+        font-family: var(--font-ui);
+        font-size: 13px;
+        font-weight: 500;
+        background: var(--ground);
+        border: 1px solid var(--line-strong);
+        border-radius: 3px;
+        padding: 0.1rem 0.45rem;
+        color: var(--ink);
+        white-space: nowrap;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 2rem;
+      }
+      .footer-in {
+        max-width: 72rem;
+        margin: 0 auto;
+        padding: 2rem clamp(1.25rem, 5vw, 3rem) 4rem;
+        display: grid;
+        gap: 0.6rem;
+      }
+
+      /* ---------------- print: a proper handout ---------------- */
+      @media print {
+        @page { size: A4; margin: 16mm; }
+        :root, :root[data-theme="dark"] {
+          --ground: #fff; --sheet: #fff; --ink: #111; --muted: #444; --faint: #666;
+          --line: #ccc; --line-strong: #999; --accent: #04563f; --accent-tint: #f2f7f5;
+          --warn-bg: #fbf7ec; --warn-ink: #5b3d00; --warn-line: #bdab74;
+          color-scheme: light;
+        }
+        body { background: #fff; font-size: 10.5pt; line-height: 1.55; }
+        .rail, .linkbox { display: none; }
+        .page { display: block; max-width: none; padding: 0; }
+        main { display: block; padding: 0; }
+        section { break-inside: avoid-page; margin-bottom: 1.4rem; }
+        .step { break-inside: avoid-page; }
+        h1 { font-size: 26pt; }
+        h2 { font-size: 14pt; margin-top: 0.8rem; }
+        .masthead-in { padding: 0 0 1rem; }
+        a { text-decoration: none; color: inherit; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="masthead">
+      <div class="masthead-in">
+        <p class="label">A guide for the team</p>
+        <h1>Using Huanga</h1>
+        <span class="rule-accent" aria-hidden="true"></span>
+        <p class="lead">
+          Work out what a project is worth, in dollars a funder can check. Three screens, about fifteen
+          minutes, no login.
+        </p>
+        <span class="linkbox">
+          <span class="label" style="color: var(--accent)">Open the tool</span>
+          <a href="https://samselwyn85.github.io/huanga-app/">samselwyn85.github.io/huanga-app/</a>
+        </span>
+      </div>
+    </header>
+
+    <div class="page">
+      <nav class="rail" aria-label="Contents">
+        <p class="label">Contents</p>
+        <ol>
+          <li><a href="#start">Before you type</a></li>
+          <li><a href="#what">What it does</a></li>
+          <li><a href="#ready">Have these ready</a></li>
+          <li><a href="#screens">The three screens</a></li>
+          <li><a href="#out">Getting it out</a></li>
+          <li><a href="#rules">Four rules of thumb</a></li>
+          <li><a href="#limits">What it will not do</a></li>
+          <li><a href="#source">Where the numbers come from</a></li>
+        </ol>
+      </nav>
+
+      <main>
+        <section id="start">
+          <div class="warn">
+            <strong>Read this before you start typing</strong>
+            <p>
+              Huanga keeps nothing. Close the tab and your work is gone — that is deliberate, because nothing
+              you type ever leaves your computer. Press <kbd>Save draft</kbd> in the top corner whenever you
+              have done anything you would rather not redo. It downloads a small file you keep.
+              <kbd>Open draft</kbd> brings it back.
+            </p>
+            <p>
+              A refresh or a stray back-button is survivable — that much is remembered. Closing the tab is
+              not.
+            </p>
+          </div>
+        </section>
+
+        <section id="what">
+          <div class="sec-head">
+            <p class="label">The short version</p>
+            <h2>What it actually does</h2>
+          </div>
+          <p>
+            The Treasury publishes what a year of full-time work, a warm home or an avoided hospital
+            admission is worth in dollars. There are <span class="fig">269</span> of these values and they
+            normally live in a spreadsheet nobody outside Wellington opens.
+          </p>
+          <p>
+            Huanga asks plain questions — how many jobs, how many homes, how many hectares — and does the
+            matching for you. Nobody has to open the spreadsheet, learn what “deadweight” means, or choose a
+            discount rate.
+          </p>
+          <div class="note">
+            <strong>It will argue with you, and that is the point</strong>
+            <p>
+              If your number climbs higher than Treasury finds believable, or a change is assumed to last
+              longer than their guidance suggests, Huanga says so — in plain words, with the citation. A big
+              number an assessor can pull apart is worth less than a smaller one they cannot.
+            </p>
+          </div>
+        </section>
+
+        <section id="ready">
+          <div class="sec-head">
+            <p class="label">Preparation</p>
+            <h2>Have these ready</h2>
+          </div>
+          <p class="small">Fifteen minutes if you have them. An afternoon of guessing if you do not.</p>
+          <div class="sheet">
+            <ul class="clean">
+              <li>How much you are asking for, and from which fund</li>
+              <li>Everything else going in — your own money, other funders, and time or space given in kind</li>
+              <li>How many people, homes or hectares the project actually changes</li>
+              <li>Of those people, how many were genuinely on a benefit beforehand</li>
+              <li>One honest sentence on what happens if the funding does not come through</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="screens">
+          <div class="sec-head">
+            <p class="label">The walkthrough</p>
+            <h2>The three screens</h2>
+          </div>
+
+          <div class="steps">
+            <div class="step">
+              <span class="n">1</span>
+              <h3>Your project</h3>
+              <div class="body">
+                <p>
+                  Name, organisation, region, fund. Then every dollar going in — not just the ask. In-kind
+                  counts: if the marae gives space or a trustee gives forty hours, that is investment.
+                </p>
+                <p>
+                  The box asking <strong>what happens without this money</strong> is the most important thing
+                  on the screen. It is the first thing an assessor tests, and the whole number rests on it.
+                  Two or three honest sentences.
+                </p>
+                <p class="small">
+                  Underneath, <em>How to count it</em> sets how many years to look ahead and whether this is
+                  a community project or a commercial venture. The defaults suit most things — leave them
+                  unless yours genuinely differs.
+                </p>
+              </div>
+            </div>
+
+            <div class="step">
+              <span class="n">2</span>
+              <h3>What will change</h3>
+              <div class="body">
+                <p>Tick everything the project changes. Only what you tick will ask you questions.</p>
+                <div class="chips">
+                  <span class="chip">People get work</span>
+                  <span class="chip">People get qualified</span>
+                  <span class="chip">Warmer, drier homes</span>
+                  <span class="chip">Belonging and connection</span>
+                  <span class="chip">Better health</span>
+                  <span class="chip">Less harm</span>
+                  <span class="chip">Tamariki stay home</span>
+                  <span class="chip">Whenua and awa</span>
+                </div>
+                <p>
+                  Huanga adds the knock-on effects itself. Say “ten people get work” and it also counts the
+                  tax they pay, the benefit no longer drawn, and being better off for having a job. You do
+                  not have to think of those.
+                </p>
+                <dl>
+                  <dt>Nothing fits?</dt>
+                  <dd>
+                    Search the full library lower down the screen, in normal words — <em>reoffending</em>,
+                    <em>damp house</em>, <em>doctor</em>, <em>kaumātua</em>. All
+                    <span class="fig">269</span> values are in there.
+                  </dd>
+                  <dt>Treasury has no value for it?</dt>
+                  <dd>
+                    Use your own figure and name where it came from. A number nobody can look up gets struck
+                    out, so the source is required rather than optional.
+                  </dd>
+                  <dt>It cannot be priced at all?</dt>
+                  <dd>
+                    Marae resilience, provenance, mana. Name these in the last box. They never enter the
+                    number — but the report says what they would have to be worth for the case to stand up,
+                    which is a stronger argument than a guess.
+                  </dd>
+                </dl>
+              </div>
+            </div>
+
+            <div class="step">
+              <span class="n">3</span>
+              <h3>What it is worth</h3>
+              <div class="body">
+                <p>
+                  One figure: what a dollar going in creates. Under it, the honest range, because the same
+                  project can swing a long way on assumptions that are all defensible.
+                  <strong>Quote the range, not just the number.</strong> It is far harder to attack.
+                </p>
+                <p>
+                  You will also see how much goes back to the Crown versus to whānau and community. For a
+                  social fund that split is often the most persuasive thing on the page.
+                </p>
+                <p class="small">
+                  <kbd>Show the working</kbd> opens every line with its Treasury row number and the four
+                  adjustments — that is for an advisor, not a first-time user.
+                  <kbd>Check my application</kbd> scores you against the six things assessors look for.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="out">
+          <div class="sec-head">
+            <p class="label">Sharing</p>
+            <h2>Getting it out</h2>
+          </div>
+          <div class="sheet">
+            <dl>
+              <dt>Save PDF</dt>
+              <dd>
+                Two pages. What it is worth, then how confident to be — including your own weaknesses, stated
+                plainly. Tick the appendix box first if a funder wants every line and source; leave it off
+                for a small application.
+              </dd>
+              <dt>Export CSV</dt>
+              <dd>Inside <em>Show the working</em>. For an analyst who wants to re-run it in Excel.</dd>
+              <dt>Save draft</dt>
+              <dd>A file you keep, so you can finish it tomorrow or hand it to someone else.</dd>
+              <dt>The tool itself</dt>
+              <dd>
+                Send people the link. Or save the page and email that one file — it works with no internet
+                and no login, and your figures are not inside it.
+              </dd>
+            </dl>
+          </div>
+        </section>
+
+        <section id="rules">
+          <div class="sec-head">
+            <p class="label">Hard-won</p>
+            <h2>Four things that will save you an argument</h2>
+          </div>
+          <div class="sheet">
+            <dl>
+              <dt>Count only who you can name</dt>
+              <dd>
+                Twelve rangatahi who were actually on Jobseeker, not the whole intake of eighteen. This is
+                the number that gets checked first.
+              </dd>
+              <dt>Two to five years, unless you can say why</dt>
+              <dd>
+                Treasury’s rule of thumb for how long a change lasts. Ten years is a big claim. Huanga will
+                flag it — either shorten it or write the reason in the note.
+              </dd>
+              <dt>Do not count the same people twice</dt>
+              <dd>
+                Warmth and mould on the same house needs both to have been independently true. Huanga catches
+                the obvious cases, not every case.
+              </dd>
+              <dt>A high number is a warning, not a win</dt>
+              <dd>
+                Treasury treats a return of one to two as most believable. If yours is five, something is
+                carrying it — find out what before an assessor does.
+              </dd>
+            </dl>
+          </div>
+        </section>
+
+        <section id="limits">
+          <div class="sec-head">
+            <p class="label">Honestly</p>
+            <h2>What it will not do</h2>
+          </div>
+          <ul class="clean">
+            <li>It does not write your application. It gives you a defensible number and the working behind it.</li>
+            <li>It does not know your project. Every figure is one you entered.</li>
+            <li>It is a forecast, not a result. Come back afterwards and check what actually happened.</li>
+            <li>
+              It has no value for everything. Some of the best reasons to fund something have no price, and
+              saying so plainly is stronger than inventing one.
+            </li>
+          </ul>
+        </section>
+
+        <section id="source">
+          <div class="sec-head">
+            <p class="label">Provenance</p>
+            <h2>Where the numbers come from</h2>
+          </div>
+          <p>
+            Every dollar figure is copied unchanged from the Treasury’s CBAx Spreadsheet Model — the same
+            source government agencies use for budget bids. Nothing is invented or adjusted. Each line in the
+            report names the row it came from, so anyone can look it up.
+          </p>
+          <p class="small">
+            CBAx Spreadsheet Model, October 2025, in <span class="fig">2026</span> dollars. © The Treasury,
+            licensed CC BY 4.0.
+          </p>
+          <div class="note">
+            <strong>Nothing is stored anywhere</strong>
+            <p>
+              There is no server, no account, no analytics. Draft figures are safe to put in before the board
+              has seen them. The trade-off is the one at the top of this page: you have to save your own
+              work.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <div class="footer-in">
+        <p class="small">
+          Questions, or something that looks wrong? Tell Sam — particularly if a number comes out somewhere
+          you did not expect. That is worth knowing about.
+        </p>
+        <p class="label">Huanga · Ngā Waihua o Paerangi Trust</p>
+      </div>
+    </footer>
+
+    <script>
+      // Mark the section being read in the contents rail. Progressive: the rail
+      // is hidden below 62rem and the page reads fine without any of this.
+      (function () {
+        var links = Array.prototype.slice.call(document.querySelectorAll(".rail a"));
+        if (!links.length || !("IntersectionObserver" in window)) return;
+
+        var byId = {};
+        links.forEach(function (a) {
+          byId[a.getAttribute("href").slice(1)] = a;
+        });
+
+        var seen = new Set();
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) seen.add(e.target.id);
+              else seen.delete(e.target.id);
+            });
+            links.forEach(function (a) {
+              a.classList.remove("here");
+            });
+            var first = links.filter(function (a) {
+              return seen.has(a.getAttribute("href").slice(1));
+            })[0];
+            if (first) first.classList.add("here");
+          },
+          { rootMargin: "-10% 0px -70% 0px" }
+        );
+
+        Object.keys(byId).forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) observer.observe(el);
+        });
+      })();
+    </script>
+  </body>
+</html>

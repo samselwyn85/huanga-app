@@ -200,7 +200,7 @@ export default function App() {
         <div className="wrap" style={{ paddingBlock: "1.25rem", display: "flex", gap: "1.5rem", flexWrap: "wrap", justifyContent: "space-between" }}>
           <p className="field-help" style={{ maxWidth: "44ch" }}>
             Impact values © The Treasury, CC BY 4.0. Nothing you type is sent anywhere — close the tab and it is gone
-            unless you saved a file.
+            unless you saved a file. <a href="./guide.html">How to use Huanga</a>.
           </p>
           <label style={{ display: "flex", gap: ".5rem", alignItems: "center", fontSize: "12.5px", color: "var(--muted)" }}>
             <input
