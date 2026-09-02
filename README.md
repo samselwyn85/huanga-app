@@ -1,10 +1,22 @@
 # Huanga
 
+**Use it: https://samselwyn85.github.io/huanga-app/**
+
 Work out what a project is worth, in dollars anyone can check.
 
 Plain questions on the surface — how many jobs, how many homes, how many hectares — matched underneath to the Treasury's published CBAx impact values. No login, no server, nothing you type leaves the device.
 
 The whole tool is one HTML file. Email it, open it in any browser, use it on a plane.
+
+## What it does
+
+Three screens: name the project and the money going in, tick what it changes, read what it is worth.
+
+Underneath, every answer is pinned to one of 269 published Treasury values, with the four SROI filters applied so the claim is what the project caused rather than everything that happened. Nobody has to open a spreadsheet, learn the word "deadweight", or pick a discount rate.
+
+It also argues with you, which is the point. If the return climbs above the range Treasury calls robust, or a change is assumed to last longer than Treasury's rule of thumb, or the same value gets claimed twice, it says so — in plain words, with the citation attached. A big number an assessor can pull apart is worth less than a smaller one they cannot.
+
+Things that genuinely cannot be priced — marae resilience, provenance, mana — are named separately and never enter the ratio. The report says what they would have to be worth for the case to stand on its own.
 
 ## Running it
 
