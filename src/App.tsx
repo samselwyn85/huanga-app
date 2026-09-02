@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 
 import { moneyShort, ratio } from "./format";
 import Changes from "./screens/Changes";
+import HelpOverlay from "./screens/Help";
 import Project from "./screens/Project";
 import Report from "./screens/Report";
 import Return, { useResult } from "./screens/Return";
@@ -106,6 +107,7 @@ export default function App() {
 
   const fileRef = useRef<HTMLInputElement>(null);
   const [error, setError] = useState<string | null>(null);
+  const [helpOpen, setHelpOpen] = useState(false);
 
   const onImport = async (file: File | undefined) => {
     if (!file) return;
@@ -127,7 +129,21 @@ export default function App() {
             <span className="u-label">{core.title || "Untitled project"}</span>
           </div>
           <LiveFigures />
-          <div style={{ display: "flex", gap: ".4rem", flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: ".4rem", flexWrap: "wrap", alignItems: "center" }}>
+            <button
+              type="button"
+              onClick={() => setHelpOpen(true)}
+              aria-label="How Huanga works"
+              title="How Huanga works"
+              style={{
+                display: "grid", placeItems: "center", width: "2rem", height: "2rem",
+                borderRadius: "50%", border: "1px solid var(--line-strong)",
+                background: "var(--sheet)", color: "var(--muted)",
+                font: "inherit", fontSize: "13px", fontWeight: 500, cursor: "pointer",
+              }}
+            >
+              ?
+            </button>
             <button type="button" className="btn-quiet" onClick={() => exportDraft(core)}>
               Save draft
             </button>
@@ -195,6 +211,8 @@ export default function App() {
       </main>
 
       <Report />
+
+      {helpOpen ? <HelpOverlay onClose={() => setHelpOpen(false)} /> : null}
 
       <footer className="no-print" style={{ borderTop: "1px solid var(--line)", marginTop: "2rem" }}>
         <div className="wrap" style={{ paddingBlock: "1.25rem", display: "flex", gap: "1.5rem", flexWrap: "wrap", justifyContent: "space-between" }}>
