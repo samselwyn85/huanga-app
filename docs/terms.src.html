@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en-NZ">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The words, explained</title>
+    <meta
+      name="description"
+      content="Every term Treasury and economists use around social value, explained in plain English against one worked example."
+    />
+    <meta name="theme-color" content="#046a4e" />
+    <style>
+      /*<!--FONTS-->*/
+
+      /* Huanga's system, pitched as a teaching page: the live figure is the
+         hero, the words hang off it, and one example runs the whole way. */
+
+      :root {
+        --ground:#f6f8f7; --sheet:#ffffff; --ink:#131615; --muted:#666d6b; --faint:#949c99;
+        --line:#e2e6e4; --line-strong:#cbd2cf;
+        --accent:#046a4e; --accent-tint:#e7f1ec; --accent-ink:#ffffff;
+        --warn-ink:#744d00; --warn-bg:#fbf3e0; --warn-line:#e3ce9c;
+        --font-ui:Poppins,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+        --font-fig:"Roboto Slab",Georgia,"Times New Roman",serif;
+        --measure:36rem;
+        color-scheme:light;
+      }
+      @media (prefers-color-scheme:dark){
+        :root:not([data-theme="light"]){
+          --ground:#0f1211; --sheet:#171b1a; --ink:#edefee; --muted:#a0a8a5; --faint:#6e7673;
+          --line:#282e2c; --line-strong:#3a4240;
+          --accent:#3dd39e; --accent-tint:#12261f; --accent-ink:#0f1211;
+          --warn-ink:#e8c271; --warn-bg:#241e10; --warn-line:#4a3d1c;
+          color-scheme:dark;
+        }
+      }
+      :root[data-theme="dark"]{
+        --ground:#0f1211; --sheet:#171b1a; --ink:#edefee; --muted:#a0a8a5; --faint:#6e7673;
+        --line:#282e2c; --line-strong:#3a4240;
+        --accent:#3dd39e; --accent-tint:#12261f; --accent-ink:#0f1211;
+        --warn-ink:#e8c271; --warn-bg:#241e10; --warn-line:#4a3d1c;
+        color-scheme:dark;
+      }
+
+      *,*::before,*::after{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+      body{
+        margin:0;background:var(--ground);color:var(--ink);
+        font-family:var(--font-ui);font-weight:300;font-size:16px;line-height:1.68;
+        -webkit-font-smoothing:antialiased;
+      }
+      .wrap{max-width:52rem;margin:0 auto;padding:0 clamp(1rem,5vw,2.25rem)}
+
+      h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.035em;line-height:1.14;text-wrap:balance}
+      h1{font-size:clamp(2.2rem,6.5vw,3.4rem);letter-spacing:-.048em}
+      h2{font-size:clamp(1.35rem,3.2vw,1.8rem)}
+      h3{font-size:1.05rem;font-weight:600;letter-spacing:-.012em}
+      p{margin:0}
+      strong{font-weight:500;color:var(--ink)}
+      em{font-style:normal;color:var(--muted)}
+
+      .label{margin:0;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+      .lead{font-weight:200;font-size:clamp(1.1rem,2.5vw,1.4rem);line-height:1.5;color:var(--muted);max-width:32ch}
+      .small{font-size:14px;color:var(--muted);line-height:1.6}
+      .fig{font-family:var(--font-fig);font-variant-numeric:tabular-nums}
+
+      a{color:var(--accent);text-underline-offset:3px}
+      a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+      header.top{background:var(--sheet);border-bottom:1px solid var(--line)}
+      .top-in{display:grid;gap:1.1rem;padding:clamp(2.5rem,8vw,5rem) 0 clamp(2rem,4vw,3rem)}
+      .rule{width:3.5rem;height:2px;background:var(--accent)}
+
+      main{display:grid;gap:clamp(2.75rem,6vw,4.5rem);padding:clamp(2.5rem,6vw,4rem) 0 2rem}
+      section{display:grid;gap:1.15rem;scroll-margin-top:1.5rem}
+      section>p,section>.lead{max-width:var(--measure)}
+      .sec-head{display:grid;gap:.45rem}
+
+      .sheet{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:clamp(1.15rem,3.5vw,1.85rem);display:grid;gap:1rem}
+
+      .callout{display:grid;gap:.4rem;border-left:3px solid var(--accent);background:var(--accent-tint);padding:1rem 1.2rem;border-radius:0 4px 4px 0;max-width:var(--measure)}
+      .callout strong{color:var(--accent);font-weight:600}
+      .callout p{color:var(--muted);font-size:14.5px}
+
+      .warn{display:grid;gap:.4rem;border-left:3px solid var(--warn-line);background:var(--warn-bg);color:var(--warn-ink);padding:1rem 1.2rem;border-radius:0 4px 4px 0;max-width:var(--measure)}
+      .warn strong{color:inherit;font-weight:600}
+      .warn p{font-size:14.5px}
+
+      /* ---------------- the live calculator ---------------- */
+      .calc{position:sticky;top:0;z-index:10;background:var(--sheet);border:1px solid var(--line);border-bottom-width:2px;border-bottom-color:var(--accent);border-radius:4px;padding:1rem 1.25rem;display:grid;gap:.55rem}
+      .calc-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1rem}
+      .calc-fig{font-family:var(--font-fig);font-variant-numeric:tabular-nums;font-weight:700;letter-spacing:-.04em;font-size:clamp(1.9rem,5.5vw,2.6rem);color:var(--accent);line-height:1}
+      .calc-of{font-size:13px;color:var(--muted)}
+      .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+      .bar i{display:block;height:100%;background:var(--accent);border-radius:3px;transition:width .18s ease}
+      @media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+      .dial{display:grid;gap:.45rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+      .dial:first-of-type{border-top:0}
+      .dial-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem 1rem}
+      .dial-q{font-weight:500}
+      .dial-val{font-family:var(--font-fig);font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent);white-space:nowrap}
+      input[type=range]{width:100%;accent-color:var(--accent);margin:.2rem 0}
+      .dial-note{font-size:14px;color:var(--muted);line-height:1.6;max-width:var(--measure)}
+      .dial-effect{font-size:13px;color:var(--faint)}
+      .dial-effect b{font-family:var(--font-fig);font-variant-numeric:tabular-nums;font-weight:400;color:var(--muted)}
+
+      /* ---------------- confusable pairs ---------------- */
+      .pair{display:grid;gap:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--sheet)}
+      @media (min-width:42rem){.pair{grid-template-columns:1fr 1fr}}
+      .pair>div{padding:1.1rem 1.25rem;display:grid;gap:.35rem;align-content:start}
+      .pair>div+div{border-top:1px solid var(--line)}
+      @media (min-width:42rem){.pair>div+div{border-top:0;border-left:1px solid var(--line)}}
+      .pair h3{color:var(--accent)}
+      .pair p{font-size:14.5px;color:var(--muted)}
+
+      /* ---------------- glossary ---------------- */
+      .search{display:grid;gap:.4rem;margin-bottom:.5rem}
+      .search input{
+        font:inherit;width:100%;padding:.65rem .85rem;color:var(--ink);background:var(--sheet);
+        border:1px solid var(--line-strong);border-radius:3px;
+      }
+      .search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-tint)}
+
+      .terms{display:grid}
+      .entry{padding:1.1rem 0;border-top:1px solid var(--line);display:grid;gap:.3rem}
+      .entry:first-child{border-top:0}
+      .entry-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem .75rem}
+      .entry-term{font-weight:600;letter-spacing:-.012em}
+      .entry-tag{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);border:1px solid var(--line);border-radius:100px;padding:.1rem .5rem}
+      .entry-plain{color:var(--ink);font-size:15px}
+      .entry-eg{font-size:14px;color:var(--muted);border-left:2px solid var(--accent-tint);padding-left:.85rem}
+      .entry-eg b{font-weight:500;color:var(--accent)}
+      .empty{padding:1.5rem 0;color:var(--muted);font-size:14.5px}
+
+      footer{border-top:1px solid var(--line);margin-top:1.5rem}
+      .foot-in{padding:1.75rem 0 3.5rem;display:grid;gap:.5rem}
+
+      @media print{
+        @page{size:A4;margin:14mm}
+        :root,:root[data-theme="dark"]{
+          --ground:#fff;--sheet:#fff;--ink:#111;--muted:#444;--faint:#666;--line:#ccc;--line-strong:#999;
+          --accent:#04563f;--accent-tint:#f2f7f5;--warn-bg:#fbf7ec;--warn-ink:#5b3d00;color-scheme:light;
+        }
+        body{background:#fff;font-size:10pt;line-height:1.5}
+        main{gap:1.5rem;padding:.5rem 0}
+        .calc{position:static;break-inside:avoid}
+        .search,input[type=range]{display:none}
+        .entry,.pair,.dial{break-inside:avoid}
+        a{color:inherit;text-decoration:none}
+      }
+      @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+    </style>
+  </head>
+
+  <body>
+    <header class="top">
+      <div class="wrap top-in">
+        <p class="label">Huanga · plain English</p>
+        <h1>The words, explained</h1>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="lead">
+          Every term Treasury, economists and funders use — worked through one example you can follow all
+          the way down.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <!-- ============ the example ============ -->
+      <section id="example">
+        <div class="sec-head">
+          <p class="label">One example, the whole way</p>
+          <h2>Ten rangatahi get jobs</h2>
+        </div>
+        <p>
+          Your programme puts <strong>ten rangatahi into full-time work</strong>. Treasury publishes what one
+          year of that job is worth in take-home pay: <strong class="fig">$42,591</strong> — a real figure,
+          CBAx row 74.
+        </p>
+        <p>
+          So the obvious claim is ten times that: <strong class="fig">$425,910</strong> of value, every year.
+        </p>
+        <p>
+          That number is wrong, and every term below is a reason why. Drag the sliders and watch what each
+          one does.
+        </p>
+      </section>
+
+      <!-- ============ the calculator ============ -->
+      <section id="walk">
+        <div class="calc" role="group" aria-label="Running total">
+          <div class="calc-top">
+            <div>
+              <p class="label">What you can actually claim</p>
+              <p class="calc-fig" id="total">$562,765</p>
+            </div>
+            <p class="calc-of">
+              of <span class="fig">$2,129,550</span> claimed<br />
+              <span id="share">26%</span> survives · <span id="ratio">$2.84</span> per $1 on $200,000
+            </p>
+          </div>
+          <div class="bar" aria-hidden="true"><i id="bar" style="width:26%"></i></div>
+        </div>
+
+        <div class="sheet" style="gap:0">
+          <!-- deadweight -->
+          <div class="dial">
+            <div class="dial-head">
+              <span class="dial-q">Would it have happened anyway?</span>
+              <span class="dial-val"><span id="dwv">25</span>%</span>
+            </div>
+            <input type="range" id="dw" min="0" max="80" value="25" step="5"
+                   aria-label="Deadweight percentage" />
+            <p class="dial-note">
+              <strong>Deadweight.</strong> Some of your ten had good CVs and whānau connections and would
+              have found work without you. At 25%, you are saying two or three of them were going to get
+              there regardless — so you do not claim those.
+            </p>
+            <p class="dial-effect">This alone removes <b id="dwe">$106,478</b> a year.</p>
+          </div>
+
+          <!-- displacement -->
+          <div class="dial">
+            <div class="dial-head">
+              <span class="dial-q">Did you take it from someone else?</span>
+              <span class="dial-val"><span id="dpv">10</span>%</span>
+            </div>
+            <input type="range" id="dp" min="0" max="80" value="10" step="5"
+                   aria-label="Displacement percentage" />
+            <p class="dial-note">
+              <strong>Displacement.</strong> Ten chairs, twenty people. If your rangatahi simply got the
+              chairs someone else would have got, the district has no more people working than before — you
+              changed who sat down, not how many seats there were. At 100% you created nothing. At 0% the
+              employer opened a whole new shift because of you.
+            </p>
+            <p class="dial-effect">This removes a further <b id="dpe">$31,943</b> a year.</p>
+          </div>
+
+          <!-- attribution -->
+          <div class="dial">
+            <div class="dial-head">
+              <span class="dial-q">How much of it was you?</span>
+              <span class="dial-val"><span id="atv">50</span>%</span>
+            </div>
+            <input type="range" id="at" min="5" max="100" value="50" step="5"
+                   aria-label="Attribution percentage" />
+            <p class="dial-note">
+              <strong>Attribution.</strong> The employer paid the wages and did the training, MSD made the
+              referral, the whānau kept them going, and the rangatahi did the work. At 50% you are claiming
+              half the credit and leaving half to everyone else. This is usually the biggest single lever,
+              and the one an assessor pushes hardest on.
+            </p>
+            <p class="dial-effect">Everything left is multiplied by this. Currently <b id="ate">$143,745</b> a year.</p>
+          </div>
+
+          <!-- drop-off -->
+          <div class="dial">
+            <div class="dial-head">
+              <span class="dial-q">Does it fade?</span>
+              <span class="dial-val"><span id="dov">10</span>% a year</span>
+            </div>
+            <input type="range" id="do" min="0" max="50" value="10" step="5"
+                   aria-label="Drop-off percentage per year" />
+            <p class="dial-note">
+              <strong>Drop-off.</strong> Not everyone stays in work. At 10% a year, ten becomes nine, then
+              about eight. Claiming all ten still employed in a decade assumes nobody ever loses a job, gets
+              sick, or moves away.
+            </p>
+          </div>
+
+          <!-- years -->
+          <div class="dial">
+            <div class="dial-head">
+              <span class="dial-q">For how many years?</span>
+              <span class="dial-val"><span id="yrv">5</span> years</span>
+            </div>
+            <input type="range" id="yr" min="1" max="15" value="5" step="1"
+                   aria-label="Number of years" />
+            <p class="dial-note">
+              <strong>Length of impact.</strong> Treasury's rule of thumb is two to five years unless you can
+              justify longer. Push this to fifteen and watch the total — that is why they have a rule.
+            </p>
+            <p class="dial-effect">Every future year is also discounted at 2%. See <em>present value</em> below.</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>That is the whole idea</strong>
+          <p>
+            Deadweight, displacement, attribution and drop-off turn “this much good happened” into “this much
+            good happened <em>because of us</em>”. Everything else is bookkeeping.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ confusables ============ -->
+      <section id="confused">
+        <div class="sec-head">
+          <p class="label">The ones people mix up</p>
+          <h2>Easily confused</h2>
+        </div>
+
+        <div class="pair">
+          <div>
+            <h3>Deadweight</h3>
+            <p><strong>Would this person have got there without me?</strong></p>
+            <p>About <em>your</em> person, in a world where you did not exist. Looks backwards.</p>
+            <p>“Three of my ten would have found work anyway.”</p>
+          </div>
+          <div>
+            <h3>Displacement</h3>
+            <p><strong>Did my person take a seat someone else would have had?</strong></p>
+            <p>About <em>other</em> people, in the world where you do exist. Looks sideways.</p>
+            <p>“One of the seven I helped took a job another local would have got.”</p>
+          </div>
+        </div>
+
+        <div class="pair">
+          <div>
+            <h3>Flow-on impact</h3>
+            <p><strong>Count it.</strong> A real consequence for an identifiable person.</p>
+            <p>The rangatahi has work, so their tamariki grow up in a working household.</p>
+          </div>
+          <div>
+            <h3>Multiplier</h3>
+            <p><strong>Do not count it.</strong> Money moving between pockets.</p>
+            <p>Wages spent at the supermarket, so the supermarket hires. You already counted the wage.</p>
+          </div>
+        </div>
+
+        <div class="pair">
+          <div>
+            <h3>Gross</h3>
+            <p>The headline before any adjustment. <span class="fig">$425,910</span>.</p>
+          </div>
+          <div>
+            <h3>Net</h3>
+            <p>What survives the four filters. Around a third of it. This is the only number worth quoting.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ glossary ============ -->
+      <section id="glossary">
+        <div class="sec-head">
+          <p class="label">Everything else</p>
+          <h2>The rest of the vocabulary</h2>
+        </div>
+        <p class="small">
+          Sorted roughly by how often you will hear it. Two terms — QALY and WELLBY — do not fit the
+          rangatahi example, and I have said so rather than forcing them into it.
+        </p>
+
+        <div class="search">
+          <label for="q" class="label">Find a word</label>
+          <input id="q" type="search" placeholder="counterfactual, discount, proxy, transfer…"
+                 autocomplete="off" />
+        </div>
+
+        <div class="terms" id="terms">
+          <!-- entries injected below -->
+        </div>
+        <p class="empty" id="empty" hidden>Nothing matched. Try a shorter word.</p>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <div class="foot-in">
+        <p class="small">
+          Huanga · <a href="https://samselwyn85.github.io/huanga-app/">the tool</a> ·
+          <a href="https://samselwyn85.github.io/huanga-app/guide.html">the team guide</a>
+        </p>
+        <p class="label">Ngā Waihua o Paerangi Trust</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+
+        // ---------- the live worked example ----------
+        var UNIT = 42591, PEOPLE = 10, RATE = 0.02, COST = 200000;
+        var GROSS_YEAR = UNIT * PEOPLE;
+
+        var el = function (id) { return document.getElementById(id); };
+        var nz = function (n) {
+          return "$" + Math.round(n).toLocaleString("en-NZ");
+        };
+        // Mid-year discounting, the same convention the tool uses.
+        var df = function (t) { return 1 / Math.pow(1 + RATE, t + 0.5); };
+
+        var dials = ["dw", "dp", "at", "do", "yr"].map(el);
+
+        function recalc() {
+          var dw = el("dw").valueAsNumber / 100;
+          var dp = el("dp").valueAsNumber / 100;
+          var at = el("at").valueAsNumber / 100;
+          var drop = el("do").valueAsNumber / 100;
+          var years = el("yr").valueAsNumber;
+
+          var afterDw = GROSS_YEAR * (1 - dw);
+          var afterDp = afterDw * (1 - dp);
+          var afterAt = afterDp * at;
+
+          var total = 0;
+          for (var t = 0; t < years; t++) {
+            total += afterAt * Math.pow(1 - drop, t) * df(t);
+          }
+          var headline = GROSS_YEAR * years;
+
+          el("total").textContent = nz(total);
+          el("share").textContent = Math.round((total / headline) * 100) + "%";
+          el("ratio").textContent = "$" + (total / (COST * df(0))).toFixed(2);
+          el("bar").style.width = Math.min(100, (total / headline) * 100) + "%";
+
+          el("dwv").textContent = Math.round(dw * 100);
+          el("dpv").textContent = Math.round(dp * 100);
+          el("atv").textContent = Math.round(at * 100);
+          el("dov").textContent = Math.round(drop * 100);
+          el("yrv").textContent = years;
+
+          el("dwe").textContent = nz(GROSS_YEAR - afterDw);
+          el("dpe").textContent = nz(afterDw - afterDp);
+          el("ate").textContent = nz(afterAt);
+
+          document.querySelector(".calc-of .fig").textContent = nz(headline);
+        }
+
+        dials.forEach(function (d) { d.addEventListener("input", recalc); });
+        recalc();
+
+        // ---------- glossary ----------
+        var TERMS = [
+          ["Counterfactual", "core", "What would have happened if you did nothing. Every claim is measured against it.",
+           "Without the programme, six of the ten stay on Jobseeker and four drift into casual work."],
+          ["Unit value", "CBAx", "The price tag Treasury puts on one of something, for one year.",
+           "One year of full-time work at minimum wage after tax: <b>$42,591</b>."],
+          ["Proxy", "SROI", "A dollar figure standing in for something nobody actually buys or sells.",
+           "There is no shop price for feeling less lonely, so Treasury works one out from survey data."],
+          ["Cohort", "CBAx", "The group of people your project affects.",
+           "Your ten rangatahi are the cohort. A second intake next year is a second cohort."],
+          ["Time lag", "CBAx", "How long before the change starts.",
+           "If they do a year of training first, the wages start in year two. Lag of one."],
+          ["Length of impact", "CBAx", "How long the change lasts per person. Treasury's rule of thumb is two to five years.",
+           "Do the ten stay in work for three years, or ten? It changes the answer more than almost anything."],
+          ["Discounting", "core", "Money in the future is worth less than money today, so future benefits are scaled down.",
+           "A job in year five counts for about 90 cents in the dollar compared with the same job today."],
+          ["Discount rate", "Treasury", "How fast future value is scaled down. Treasury uses 2% for social projects and 8% for commercial ones.",
+           "Every proposal must be tested at both, so you cannot pick the flattering one."],
+          ["Present value", "core", "What a future stream of benefits is worth in today's money, once discounted.",
+           "Five years of your jobs is not five times year one — it is a bit less, because later years count for less."],
+          ["Net present value", "core", "Benefits minus costs, both in today's money. Written NPV.",
+           "If the jobs are worth $562,765 and the funding was $200,000, the NPV is about $363,000."],
+          ["Benefit-cost ratio", "Treasury", "Benefits divided by costs. Written BCR. Treasury's name for what SROI calls the ratio.",
+           "$2.81 of value for every $1 of funding."],
+          ["Return on investment", "Treasury", "Another name for the same thing, written RoI. Treasury treats 1 to 2 as the most believable range.",
+           "If yours comes out at 7, expect to be asked what is carrying it."],
+          ["Social return on investment", "SROI", "The method: value the social change, filter out what you did not cause, compare it with what went in.",
+           "Written SROI. The four filters are what make it social return rather than just accounting."],
+          ["Sensitivity analysis", "Treasury", "Redoing the sum with different assumptions to see how much the answer moves.",
+           "Drag any slider above. That is sensitivity analysis."],
+          ["Reverse analysis", "Treasury", "Working backwards: what would you have to assume for this to just break even?",
+           "Credit could fall to 36% of what you claimed and the ten jobs would still pay for the funding."],
+          ["Opportunity cost", "core", "Funding you means not funding something else.",
+           "Treasury's guidance says it plainly: another proposal, possibly a better one, goes unfunded."],
+          ["Transfer", "economics", "Money moving from one pocket to another. Not a gain to society, so it does not count as a benefit.",
+           "A benefit payment stopping is a transfer — the Crown keeps it, the person loses it."],
+          ["Multiplier", "economics", "The idea that spending circulates and multiplies. Used in economic impact studies, not in cost-benefit analysis.",
+           "Wages spent at the supermarket. Do not add it — you already counted the wage."],
+          ["Flow-on impact", "Treasury", "A real consequence for an identifiable person beyond the one you targeted. Treasury asks you to think about these.",
+           "The rangatahi has work, so their tamariki grow up in a working household."],
+          ["Double counting", "core", "Counting the same benefit twice under two names.",
+           "Claiming the wage, then also claiming the spending of that wage."],
+          ["Government impact", "CBAx", "Value that lands with the Crown — tax collected, benefits no longer paid, services not needed.",
+           "The tax and ACC on your ten jobs."],
+          ["Non-government impact", "CBAx", "Value that lands with people — income, health, belonging.",
+           "The take-home pay, and being better off for having work."],
+          ["Fiscal", "economics", "Anything to do with government money in or out. Often used as shorthand for the government share.",
+           "“The fiscal benefit is the Jobseeker no longer paid.”"],
+          ["Real vs nominal", "economics", "Real figures strip out inflation; nominal ones do not. CBAx is in real terms.",
+           "All the values are in 2026 dollars, so you never adjust for inflation yourself."],
+          ["Price year", "CBAx", "The year the dollar figures are expressed in.",
+           "CBAx October 2025 publishes in 2026 dollars."],
+          ["WELLBY", "Treasury", "A wellbeing year: the value of moving someone one point on a 0-to-10 life satisfaction scale, for a year.",
+           "Does not fit this example. Used where the change is mood or life satisfaction rather than money."],
+          ["QALY", "health", "Quality-adjusted life year: one year of life in full health. The standard unit in health economics.",
+           "Does not fit this example. You would meet it in a health proposal, not an employment one."],
+          ["IQM", "Treasury", "Identify, Quantify, Monetise. Treasury's three steps: name the impacts, count them, then price them.",
+           "Identify: they get jobs. Quantify: ten of them. Monetise: $42,591 each."],
+          ["Living Standards Framework", "Treasury", "Treasury's framework for thinking about wellbeing across twelve domains.",
+           "Written LSF. Your jobs sit under income, consumption and wealth."],
+          ["He Ara Waiora", "Treasury", "Treasury's Māori wellbeing framework, named in their guidance alongside the LSF.",
+           "Worth asking them about — the CBAx database is not organised around it."],
+          ["CBAx", "Treasury", "Treasury's cost-benefit spreadsheet, holding 269 published dollar values for social impacts.",
+           "Where the $42,591 comes from. Agencies use it for budget bids; you can use it too."],
+          ["Evidence quality", "CBAx", "How solid the basis for a claim is. Treasury asks you to mark each one high, medium or low.",
+           "Flagging a weak line honestly is stronger than hiding it."]
+        ];
+
+        var list = el("terms");
+        var empty = el("empty");
+
+        TERMS.forEach(function (t) {
+          var d = document.createElement("div");
+          d.className = "entry";
+          d.dataset.hay = (t[0] + " " + t[1] + " " + t[2]).toLowerCase();
+          d.innerHTML =
+            '<div class="entry-top"><span class="entry-term"></span><span class="entry-tag"></span></div>' +
+            '<p class="entry-plain"></p>' +
+            '<p class="entry-eg"></p>';
+          d.querySelector(".entry-term").textContent = t[0];
+          d.querySelector(".entry-tag").textContent = t[1];
+          d.querySelector(".entry-plain").textContent = t[2];
+          d.querySelector(".entry-eg").innerHTML = t[3];
+          list.appendChild(d);
+        });
+
+        el("q").addEventListener("input", function (e) {
+          var q = e.target.value.trim().toLowerCase();
+          var shown = 0;
+          Array.prototype.forEach.call(list.children, function (d) {
+            var hit = !q || d.dataset.hay.indexOf(q) !== -1;
+            d.hidden = !hit;
+            if (hit) shown++;
+          });
+          empty.hidden = shown > 0;
+        });
+      })();
+    </script>
+  </body>
+</html>

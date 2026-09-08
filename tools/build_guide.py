@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Assemble the team guide into one self-contained file.
+Assemble the standalone documents into self-contained files.
 
 Injects the same embedded typefaces the tool uses, so the guide can be
 emailed and opened with no internet and no login — the same promise the tool
@@ -16,45 +16,56 @@ import re
 import sys
 from pathlib import Path
 
-SRC = Path("docs/guide.src.html")
+DOCS = Path("docs")
 FONTS = Path("src/styles/fonts.css")
-OUT = Path("public/guide.html")
+OUT_DIR = Path("public")
 PLACEHOLDER = "/*<!--FONTS-->*/"
 
 
-def main() -> None:
-    for path in (SRC, FONTS):
-        if not path.exists():
-            raise SystemExit(f"Missing {path}. Run tools/build_fonts.py first if it is the fonts.")
-
-    html = SRC.read_text(encoding="utf-8")
+def build_one(src: Path, fonts: str) -> Path:
+    html = src.read_text(encoding="utf-8")
     if PLACEHOLDER not in html:
-        raise SystemExit(f"{SRC} has no {PLACEHOLDER} marker to inject the fonts into.")
+        raise SystemExit(f"{src} has no {PLACEHOLDER} marker to inject the fonts into.")
 
-    fonts = FONTS.read_text(encoding="utf-8")
-    # Strip the generated-file header; the guide carries its own comments.
-    fonts = re.sub(r"^/\*.*?\*/\s*", "", fonts, count=1, flags=re.S)
+    html = html.replace(PLACEHOLDER, fonts)
 
-    html = html.replace(PLACEHOLDER, fonts.strip())
-
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(html, encoding="utf-8")
+    out = OUT_DIR / (src.name.replace(".src.html", ".html"))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(html, encoding="utf-8")
 
     faces = html.count("data:font/woff2")
     external = re.findall(r'(?:src|href)="https?://[^"]+"', html)
-    # Links out to the tool and to Treasury are fine; a resource request is not.
+    # Links out to the tool or to Treasury are fine; a resource request is not.
     resources = [u for u in external if not u.startswith('href="https://samselwyn85')]
 
-    print(f"Wrote {OUT} — {OUT.stat().st_size / 1024:.0f} KB, {faces} embedded font files")
+    print(f"  {out.name:<14} {out.stat().st_size / 1024:>6.0f} KB   {faces} embedded font files")
     if resources:
-        print("WARNING: the guide reaches for external resources:", *resources, sep="\n  ")
-    else:
-        print("Self-contained: no external resource requests.")
+        print("    WARNING: reaches for external resources:", *resources,
+              sep="\n      ")
+    return out
+
+
+def main() -> None:
+    if not FONTS.exists():
+        raise SystemExit(f"Missing {FONTS}. Run tools/build_fonts.py first.")
+
+    fonts = FONTS.read_text(encoding="utf-8")
+    # Strip the generated-file header; each document carries its own comments.
+    fonts = re.sub(r"^/\*.*?\*/\s*", "", fonts, count=1, flags=re.S).strip()
+
+    sources = sorted(DOCS.glob("*.src.html"))
+    if not sources:
+        raise SystemExit(f"No *.src.html files in {DOCS}.")
+
+    print(f"Building {len(sources)} document(s) from {DOCS}/")
+    for src in sources:
+        build_one(src, fonts)
+    print("Self-contained: no external resource requests.")
 
 
 if __name__ == "__main__":
     try:
         main()
     except Exception as exc:  # noqa: BLE001
-        print(f"Could not build the guide: {exc}", file=sys.stderr)
+        print(f"Could not build the documents: {exc}", file=sys.stderr)
         raise SystemExit(1)
